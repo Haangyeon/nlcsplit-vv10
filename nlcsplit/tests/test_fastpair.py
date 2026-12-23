@@ -127,7 +127,7 @@ def h2o2_lvl1():
     return mol, mf
 
 
-def _same_grid_full(mol, mf, level, scheme="becke"):
+def _same_grid_full(mol, mf, level, scheme=partition.DEFAULT_SCHEME):
     """在 atom_partition 的同一张网格上，一次算完全量 E_nl（不分级、不切块）。"""
     X, W, owner = partition.atom_partition(mol, level=level, scheme=scheme)
     ni = mf._numint
@@ -288,7 +288,7 @@ def test_L2_fragment_term_survives_screening(h2o2_lvl1):
     """
     mol, mf = h2o2_lvl1
     frags = [list(range(mol.natm // 2)), list(range(mol.natm // 2, mol.natm))]
-    X, W, owner = partition.atom_partition(mol, level=1, scheme="becke")
+    X, W, owner = partition.atom_partition(mol, level=1)
     ni = mf._numint
     b, C = ni.nlc_coeff(mf.xc)[0][0]
     rf = ni.eval_rho(mol, ni.eval_ao(mol, X, deriv=1), mf.make_rdm1(), xctype="GGA")

@@ -64,7 +64,7 @@ from nlcsplit import partition, nlc, geomlib
 mol = gto.M(atom=geomlib.h2o_dimer(), basis="6-31g*", unit="Angstrom", verbose=0)
 mf, *_  = partition.scf_grid(mol, xc="wb97x_v", level=1, basis="6-31g*")
 b, C      = mf._numint.nlc_coeff("wb97x_v")[0][0]
-coords, weights, owner = partition.atom_partition(mol, level=1, scheme="becke")
+coords, weights, owner = partition.atom_partition(mol, level=1)
 ao        = mf._numint.eval_ao(mol, coords, deriv=1)
 rho       = mf._numint.eval_rho(mol, ao, mf.make_rdm1(), xctype="GGA")
 sigma     = rho[1]**2 + rho[2]**2 + rho[3]**2
@@ -73,14 +73,18 @@ res = nlc.fragment_decomposition(coords, weights, rho[0], sigma,
                                  geomlib.FRAGS["(H2O)2"], b=b, C=C, owner=owner)
 ```
 
-Output (ωB97X-V/6-31G\*, water dimer, grid level 1, kcal/mol) - the same numbers
-`nlcsplit/examples/quickstart.py` prints, re-run verbatim from the source tree and archived
-as `evidence/release_qa/20261003T1901Z_quickstart_readme_example.out`:
+Output (ωB97X-V/6-31G\*, water dimer, grid level 1, kcal/mol) of `nlcsplit/examples/quickstart.py`,
+archived as `evidence/default_scheme_change/quickstart.out`:
 
 ```
-inter[(0,1)] = -0.5237      intra = -3.5457  -3.7437
-E_nl = -7.8130    E_loc = 60.8303    E_total = 53.0172
+inter[(0,1)] = -0.4836
+intra        = -3.6387 -3.6903
+E_nl         = -7.8127   E_loc = 60.8293   E_total = 53.0166
 ```
+
+The default partition is `becke-becke-rad` (Becke cells with his atomic-size adjustment). Version
+0.1.0 used the unadjusted `becke`; pass `scheme="becke"` to reproduce its numbers. Atom-pair values
+depend strongly on the partition and are not atomic dispersion energies (`evidence/fsapt_pilot/`).
 
 $E_{\mathrm{loc}} = \beta\int\rho$, with $\beta=(1/32)(3/b^2)^{3/4}$, is exactly one-body,
 since $\int\rho$ is the electron number, so it cancels identically from any superposition

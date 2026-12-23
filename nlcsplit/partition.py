@@ -33,10 +33,15 @@ ALL_SCHEMES = tuple(SCHEMES) + CROSS_FAMILY_SCHEMES
 EXTENDED_SCHEMES = ALL_SCHEMES + ("hirshfeld-spherical",)
 
 # 自由原子的基态多重度（Hirshfeld 的自由原子密度按这个自旋态解 UHF）
+# 默认归属方案：Becke (1988) 连同其原子尺寸修正（Bragg–Slater 半径）。不带修正的 "becke"
+# 把重原子附近的密度算给 H，原子对读数偏得很厉害（evidence/fsapt_pilot/）。
+# 0.1.0 的默认是 "becke"：复现旧归档数字要显式传 scheme="becke"。
+DEFAULT_SCHEME = "becke-becke-rad"
+
 FREE_ATOM_MULT = {"H": 2, "C": 3, "N": 4, "O": 3, "F": 2}
 
 
-def partition_matrix(mol, coords, scheme="becke"):
+def partition_matrix(mol, coords, scheme=DEFAULT_SCHEME):
     """未归一化的 Becke 乘积因子 p_a(r)：返回 (natm, N)。
 
     与 gen_grid.get_partition 内部的 gen_grid_partition 走**同一个**入口
@@ -92,7 +97,7 @@ def partition_matrix(mol, coords, scheme="becke"):
     return pbecke
 
 
-def atom_partition(mol, level=3, scheme="becke"):
+def atom_partition(mol, level=3, scheme=DEFAULT_SCHEME):
     """返回 (coords (N,3), weights (N,), owner (N,)int)。
 
     owner[i] = 第 i 个网格点归属的原子序号；weights 已含分区因子。
@@ -109,7 +114,7 @@ def atom_partition(mol, level=3, scheme="becke"):
     return coords, weights, owner
 
 
-def partition_factors(mol, level=3, scheme="becke"):
+def partition_factors(mol, level=3, scheme=DEFAULT_SCHEME):
     """逐点多中心归属因子：返回 (coords (N,3), base_w (N,), S (N,natm))。
 
     base_w 是各原子子网格的原始体积元（未乘任何分区因子），S[:,a] 是归一化后的
@@ -235,19 +240,18 @@ def _normalize_promolecule_weights(mol, coords, W, scheme):
     return S, S_alt, n_zero
 
 
-def spherical_hirshfeld_factors(mol, coords, basis="6-31g*", mult=None, nrad=400, ndir=252):
+def spherical_hirshfeld_factors(mol, coords, basis="6-31g*", mult=None, nrad=400, ndir=302):
     """球平均自由原子 Hirshfeld (`hirshfeld-spherical`)：返回 `(S, S_alt, n_zero)`。
 
-    对每个元素在统一对数径向网格（默认 nrad=400）与 Fibonacci 球面格点（默认 ndir=252）上
+    对每个元素在统一对数径向网格（默认 nrad=400）与 Lebedev 球面求积（默认 ndir=302 点）上
     对自由原子 UHF 密度做球平均，消除简并开壳层原子（如 C/O）在不同 OpenBLAS 线程数下的
-    p 轨道取向随机性，将跨线程权重抖动从 ~0.64 压至 ~1e-5。
+    p 轨道取向随机性（不同线程数下 UHF 可落到不同取向的简并解）。Lebedev 求积对基组的
+    角动量是精确的，球平均因而与取向无关；旧的 Fibonacci 等权格点不精确，残留约 1e-4 抖动。
     """
     coords = np.asarray(coords, dtype=float)
     mult = FREE_ATOM_MULT if mult is None else mult
-    idx = np.arange(ndir)
-    phi = np.arccos(1.0 - 2.0 * (idx + 0.5) / ndir)
-    th = np.pi * (1.0 + 5.0 ** 0.5) * idx
-    dirs = np.stack([np.sin(phi) * np.cos(th), np.sin(phi) * np.sin(th), np.cos(phi)], axis=1)
+    leb = gen_grid.MakeAngularGrid(ndir)
+    dirs, ang_w = leb[:, :3], leb[:, 3] / leb[:, 3].sum()
 
     ni = numint.NumInt()
     tables = {}
@@ -269,7 +273,7 @@ def spherical_hirshfeld_factors(mol, coords, basis="6-31g*", mult=None, nrad=400
         pts = (rad[:, None, None] * dirs[None, :, :]).reshape(-1, 3)
         ao = ni.eval_ao(atm, pts, deriv=1)
         rho = ni.eval_rho(atm, ao, dm, xctype="GGA")[0].reshape(nrad, ndir)
-        log_rho = np.log(np.clip(rho.mean(axis=1), 1e-300, None))
+        log_rho = np.log(np.clip(rho @ ang_w, 1e-300, None))
         tables[sym] = (rad, log_rho)
 
     W = np.vstack([
@@ -312,7 +316,7 @@ def hirshfeld_factors(mol, coords, basis="6-31g*", mult=None, spherical=False):
     return _normalize_promolecule_weights(mol, coords, W, "hirshfeld")
 
 
-def scheme_factors(mol, coords, scheme="becke", basis="6-31g*"):
+def scheme_factors(mol, coords, scheme=DEFAULT_SCHEME, basis="6-31g*"):
     """任意归属方案（家族内四方案 + 家族外及球平均扩展）在同一批点上的逐点权重 S (natm, N)。
 
     家族内走 `partition_matrix` 再按列归一，与包外脚本一致；家族外走各自构造函数。

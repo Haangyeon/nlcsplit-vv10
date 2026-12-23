@@ -1,4 +1,4 @@
-985 files
+1013 files
 .github/workflows/ci.yml
 CITATION.cff
 CONTRIBUTING.md
@@ -849,6 +849,34 @@ tools/audit_no_gamess.js
 tools/audit_share_rule.js
 tools/make_public_repo.js
 nlcsplit/examples/spectrum_two_zone.py
+tools/make_fig_spectrum_sizeadj.py
+figs/fig_spatial_distance_spectrum_sizeadj.png
+evidence/default_scheme_change/MANIFEST.sha256
+evidence/default_scheme_change/README.md
+evidence/default_scheme_change/determinism_10x.out
+evidence/default_scheme_change/hirshfeld_shift.py
+evidence/default_scheme_change/hirshfeld_shift_new.out
+evidence/default_scheme_change/hirshfeld_shift_old.out
+evidence/default_scheme_change/quickstart.out
+evidence/default_scheme_change/quickstart.out.rc
+evidence/default_scheme_change/spectrum_two_zone.out
+evidence/default_scheme_change/spectrum_two_zone.out.rc
+evidence/default_scheme_change/table1_from_archive.out
+evidence/default_scheme_change/table1_from_archive.py
+evidence/default_scheme_change/tests_full_pyscf2.14.0.out
+evidence/default_scheme_change/tests_full_pyscf2.14.0.out.rc
+evidence/default_scheme_change/tests_notslow_pyscf2.12.1.out
+evidence/default_scheme_change/tests_notslow_pyscf2.12.1.out.rc
+evidence/default_scheme_change/tests_notslow_pyscf2.14.0.out
+evidence/default_scheme_change/tests_notslow_pyscf2.14.0.out.rc
+evidence/default_scheme_change/tests_pyargs_pyscf2.12.1.out
+evidence/default_scheme_change/tests_pyargs_pyscf2.12.1.out.rc
+evidence/default_scheme_change/tests_pyargs_pyscf2.14.0.out
+evidence/default_scheme_change/tests_pyargs_pyscf2.14.0.out.rc
+evidence/default_scheme_change/uhf_orientation.out
+evidence/default_scheme_change/uhf_orientation.out.rc
+evidence/default_scheme_change/uhf_orientation.py
+evidence/default_scheme_change/uhf_orientation_summary.py
 evidence/fsapt_pilot/MANIFEST.sha256
 evidence/fsapt_pilot/PROTOCOL.md
 evidence/fsapt_pilot/RESULTS.md

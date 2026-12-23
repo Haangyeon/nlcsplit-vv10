@@ -173,6 +173,25 @@ print(json.dumps({
     assert diff_eab <= 1e-4, f"|dE_AB| = {diff_eab:.3e} kcal/mol > 1e-4 across threads"
 
 
+def test_spherical_hirshfeld_angular_quadrature_is_converged():
+    """球平均必须与求积阶数无关，否则简并开壳层原子 (C/O) 的 p 轨道取向会漏进权重。"""
+    mol = gto.M(atom="C 0 0 0; O 0 0 1.13", basis="6-31g*", unit="Angstrom", verbose=0)
+    x = np.linspace(-2.0, 3.0, 9)
+    coords = np.array([(i, j, k) for i in x for j in x for k in x])
+    S302 = partition.spherical_hirshfeld_factors(mol, coords, ndir=302)[0]
+    S590 = partition.spherical_hirshfeld_factors(mol, coords, ndir=590)[0]
+    assert np.abs(S302 - S590).max() < 1e-8
+
+
+def test_default_scheme_has_atomic_size_adjustment():
+    mol = gto.M(atom="C 0 0 0; H 0 0 1.09", basis="sto-3g", unit="Angstrom", spin=1, verbose=0)
+    coords = np.random.default_rng(0).uniform(-3, 4, size=(200, 3))
+    assert partition.DEFAULT_SCHEME == "becke-becke-rad"
+    default = partition.scheme_factors(mol, coords)
+    assert np.array_equal(default, partition.scheme_factors(mol, coords, scheme="becke-becke-rad"))
+    assert np.abs(default - partition.scheme_factors(mol, coords, scheme="becke")).max() > 0.1
+
+
 def test_two_zone_attribution_and_negative_controls():
     edges = np.array([0.0, 1.5, 3.0, 4.5, 6.0, np.inf], dtype=float)
     scheme_bins = {

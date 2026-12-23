@@ -1,0 +1,7 @@
+......s..............................ss................................. [ 88%]
+.........                                                                [100%]
+=========================== short test summary info ============================
+SKIPPED [1] nlcsplit/tests/test_cc_convention.py:133: S22 官方几何未取回（跑 nlcsplit/tools/get_s22.sh）
+SKIPPED [1] nlcsplit/tests/test_geometry.py:101: S22 官方几何未取回（跑 nlcsplit/tools/get_s22.sh）
+SKIPPED [1] nlcsplit/tests/test_geometry.py:126: S22 官方几何未取回（跑 nlcsplit/tools/get_s22.sh）
+78 passed, 3 skipped in 1236.79s (0:20:36)

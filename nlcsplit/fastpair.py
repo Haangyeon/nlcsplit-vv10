@@ -281,7 +281,7 @@ def build_blocks(coords, wr, w0, kap, owner_kept, natm, tree_kwargs=None):
     return blocks
 
 
-def screened_decomposition(mol, mf, level=1, scheme="becke", screen=None,
+def screened_decomposition(mol, mf, level=1, scheme=partition.DEFAULT_SCHEME, screen=None,
                            bound="tree", mass_frac=0.01, radius_frac=1 / 3,
                            min_pts=32):
     """带可证截断误差的原子对分解；`pairs` 按原子对记账，片段和只是它的分组求和。

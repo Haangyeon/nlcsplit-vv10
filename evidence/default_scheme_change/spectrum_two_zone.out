@@ -1,0 +1,12 @@
+E_AB = -0.4836 kcal/mol
+  O0-H4 -0.2047
+  O0-O3 -0.1929
+  O0-H5 -0.0280
+becke                E_AB = -0.5234
+becke-becke-rad      E_AB = -0.4836
+becke-treutler       E_AB = -0.4985
+stratmann            E_AB = -0.5213
+voronoi              E_AB = -0.5053
+hirshfeld-spherical  E_AB = -0.5187
+R < 4.5 A  span = 0.0398 kcal/mol
+R >= 4.5 A span = 0.0000 kcal/mol

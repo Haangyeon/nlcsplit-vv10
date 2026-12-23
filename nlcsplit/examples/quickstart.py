@@ -8,7 +8,7 @@ mol = gto.M(atom=geomlib.h2o_dimer(), basis="6-31g*", unit="Angstrom", verbose=0
 mf, X0, W0, rho0, sig0 = partition.scf_grid(mol, xc="wb97x_v", level=1, basis="6-31g*")
 b, C = mf._numint.nlc_coeff("wb97x_v")[0][0]
 
-coords, weights, owner = partition.atom_partition(mol, level=1, scheme="becke")
+coords, weights, owner = partition.atom_partition(mol, level=1)
 ao = mf._numint.eval_ao(mol, coords, deriv=1)
 rho = mf._numint.eval_rho(mol, ao, mf.make_rdm1(), xctype="GGA")
 sigma = rho[1] ** 2 + rho[2] ** 2 + rho[3] ** 2
