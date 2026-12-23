@@ -1,0 +1,42 @@
+# artifact_kind=wo6_kernel_params_and_scaling
+# start_utc=2026-12-05T13:21:01Z
+# python=3.10.18 numpy=2.2.6 pyscf=2.12.1
+# omp_threads=24 basis=6-31g* level=1
+
+=== PARAMETER SET: vv10 (xc=vv10, b=5.9, C=0.0093, native_sc=True) ===
+  vv10               (H2O)2           dE_NLC= -0.629 share= 18.5% E_AB(B)= -0.634 P/d=1.01 <3.5=95.6% >=5= 0.0% span4=0.0449 span6=0.0449 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=6.8e-06
+  vv10               (NH3)2           dE_NLC= -0.717 share=   n/a E_AB(B)= -0.682 P/d=0.95 <3.5=90.7% >=5= 0.2% span4=0.0297 span6=0.0346 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=1.2e-05
+  vv10               (CH4)2           dE_NLC= -0.537 share=   n/a E_AB(B)= -0.491 P/d=0.92 <3.5=77.2% >=5= 1.3% span4=0.0035 span6=0.0091 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=2.1e-05
+  vv10               benzene dimer A  dE_NLC= -4.445 share=129.6% E_AB(B)= -4.097 P/d=0.92 <3.5=67.5% >=5= 4.1% span4=0.0277 span6=0.0622 L1(<4.5)= 97.9% asymp(>=5)=0.0008 kdiff=3.4e-05
+  vv10               benzene dimer B  dE_NLC= -2.456 share= 60.9% E_AB(B)= -2.427 P/d=0.99 <3.5=64.3% >=5= 8.9% span4=0.2261 span6=0.2450 L1(<4.5)= 97.7% asymp(>=5)=0.0028 kdiff=3.5e-05
+  vv10               benzene...H2O    dE_NLC= -1.322 share= 38.6% E_AB(B)= -1.415 P/d=1.07 <3.5=80.9% >=5= 0.7% span4=0.2561 span6=0.2858 L1(<4.5)= 99.8% asymp(>=5)=0.0001 kdiff=2.2e-05
+  vv10               benzene...NH3    dE_NLC= -1.381 share= 57.7% E_AB(B)= -1.437 P/d=1.04 <3.5=75.7% >=5= 1.5% span4=0.2290 span6=0.2458 L1(<4.5)= 99.8% asymp(>=5)=0.0001 kdiff=2.4e-05
+  vv10               benzene...CH4    dE_NLC= -1.445 share= 78.6% E_AB(B)= -1.477 P/d=1.02 <3.5=72.1% >=5= 2.5% span4=0.2189 span6=0.2504 L1(<4.5)= 99.7% asymp(>=5)=0.0001 kdiff=3.0e-05
+
+=== PARAMETER SET: lc_vv10 (xc=lc_vv10, b=6.3, C=0.0089, native_sc=True) ===
+  lc_vv10            (H2O)2           dE_NLC= -0.570 share= 16.2% E_AB(B)= -0.579 P/d=1.02 <3.5=95.2% >=5= 0.0% span4=0.0392 span6=0.0392 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=5.0e-06
+  lc_vv10            (NH3)2           dE_NLC= -0.652 share= 69.5% E_AB(B)= -0.628 P/d=0.96 <3.5=90.1% >=5= 0.2% span4=0.0260 span6=0.0302 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=8.5e-06
+  lc_vv10            (CH4)2           dE_NLC= -0.506 share=   n/a E_AB(B)= -0.469 P/d=0.93 <3.5=76.2% >=5= 1.4% span4=0.0031 span6=0.0079 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=1.8e-05
+  lc_vv10            benzene dimer A  dE_NLC= -4.231 share=115.3% E_AB(B)= -3.938 P/d=0.93 <3.5=66.6% >=5= 4.3% span4=0.0254 span6=0.0560 L1(<4.5)= 97.7% asymp(>=5)=0.0008 kdiff=2.3e-05
+  lc_vv10            benzene dimer B  dE_NLC= -2.327 share= 56.2% E_AB(B)= -2.317 P/d=1.00 <3.5=62.7% >=5= 9.5% span4=0.2019 span6=0.2181 L1(<4.5)= 97.5% asymp(>=5)=0.0027 kdiff=2.5e-05
+  lc_vv10            benzene...H2O    dE_NLC= -1.217 share= 31.3% E_AB(B)= -1.319 P/d=1.08 <3.5=79.8% >=5= 0.8% span4=0.2284 span6=0.2540 L1(<4.5)= 99.8% asymp(>=5)=0.0001 kdiff=1.6e-05
+  lc_vv10            benzene...NH3    dE_NLC= -1.288 share= 47.1% E_AB(B)= -1.354 P/d=1.05 <3.5=74.5% >=5= 1.7% span4=0.2057 span6=0.2198 L1(<4.5)= 99.8% asymp(>=5)=0.0001 kdiff=1.7e-05
+  lc_vv10            benzene...CH4    dE_NLC= -1.367 share= 66.0% E_AB(B)= -1.409 P/d=1.03 <3.5=71.0% >=5= 2.7% span4=0.1992 span6=0.2271 L1(<4.5)= 99.7% asymp(>=5)=0.0001 kdiff=2.2e-05
+
+=== PARAMETER SET: r2scan_rvv10_b157 (xc=r2scan, b=15.7, C=0.0093, native_sc=False) ===
+  r2scan_rvv10_b157  (H2O)2           dE_NLC= -0.131 share=   n/a E_AB(B)= -0.133 P/d=1.01 <3.5=90.2% >=5= 0.1% span4=0.0033 span6=0.0033 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=0.0e+00
+  r2scan_rvv10_b157  (NH3)2           dE_NLC= -0.154 share=   n/a E_AB(B)= -0.153 P/d=0.99 <3.5=81.3% >=5= 0.5% span4=0.0025 span6=0.0028 L1(<4.5)=100.0% asymp(>=5)=0.0000 kdiff=0.0e+00
+  r2scan_rvv10_b157  (CH4)2           dE_NLC= -0.141 share=   n/a E_AB(B)= -0.137 P/d=0.98 <3.5=63.7% >=5= 2.8% span4=0.0003 span6=0.0008 L1(<4.5)= 99.9% asymp(>=5)=0.0000 kdiff=0.0e+00
+  r2scan_rvv10_b157  benzene dimer A  dE_NLC= -1.247 share=   n/a E_AB(B)= -1.219 P/d=0.98 <3.5=50.6% >=5= 8.1% span4=0.0041 span6=0.0067 L1(<4.5)= 93.6% asymp(>=5)=0.0004 kdiff=0.0e+00
+  r2scan_rvv10_b157  benzene dimer B  dE_NLC= -0.740 share=   n/a E_AB(B)= -0.743 P/d=1.00 <3.5=43.7% >=5=17.9% span4=0.0270 span6=0.0291 L1(<4.5)= 93.0% asymp(>=5)=0.0013 kdiff=0.0e+00
+  r2scan_rvv10_b157  benzene...H2O    dE_NLC= -0.346 share=   n/a E_AB(B)= -0.370 P/d=1.07 <3.5=66.5% >=5= 1.7% span4=0.0386 span6=0.0432 L1(<4.5)= 99.4% asymp(>=5)=0.0000 kdiff=0.0e+00
+  r2scan_rvv10_b157  benzene...NH3    dE_NLC= -0.373 share=   n/a E_AB(B)= -0.391 P/d=1.05 <3.5=59.4% >=5= 3.3% span4=0.0351 span6=0.0377 L1(<4.5)= 99.3% asymp(>=5)=0.0000 kdiff=0.0e+00
+  r2scan_rvv10_b157  benzene...CH4    dE_NLC= -0.395 share=   n/a E_AB(B)= -0.410 P/d=1.04 <3.5=54.7% >=5= 5.3% span4=0.0340 span6=0.0384 L1(<4.5)= 99.2% asymp(>=5)=0.0001 kdiff=0.0e+00
+
+=== PART B: C99+OPENMP TILED KERNEL VS NUMPY WALL-CLOCK SCALING ===
+  (H2O)2                     natm= 6 n_kept=18295 numpy(1s)=  21.28s C(T16,1s)= 0.588s C(T16,6s)= 0.843s speedup(1s)=  36.2x speedup(6s)= 151.4x maxdiff=1.29e-14
+  benzene dimer A            natm=24 n_kept=77072 numpy(1s)= 395.62s C(T16,1s)= 9.260s C(T16,6s)= 9.992s speedup(1s)=  42.7x speedup(6s)= 237.6x maxdiff=1.79e-13
+  adenine...thymine (stack)  natm=30 n_kept=104682 numpy(1s)= 746.01s C(T16,1s)=14.087s C(T16,6s)=18.608s speedup(1s)=  53.0x speedup(6s)= 240.6x maxdiff=5.63e-13
+  n-heptane dimer (AD7)      natm=46 n_kept=127536 numpy(1s)=1130.82s C(T16,1s)=22.936s C(T16,6s)=27.245s speedup(1s)=  49.3x speedup(6s)= 249.0x maxdiff=2.90e-13
+
+# exit=0 at 2026-12-05T15:47:03Z

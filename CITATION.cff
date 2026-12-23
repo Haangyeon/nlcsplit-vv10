@@ -1,0 +1,46 @@
+# CFF 1.2.0 metadata for nlcsplit.
+# Author affiliations and ORCIDs verified against institutional records, orcid.org, and Crossref.
+# Canonical archive identifier: Zenodo concept DOI below.
+cff-version: 1.2.0
+message: "If you use nlcsplit, please cite the software record and the method paper."
+title: "nlcsplit: fragment and pair resolution of the VV10 nonlocal-correlation energy"
+authors:
+  - family-names: Xia
+    given-names: Angran
+    name-variant:
+      - family-names: 夏
+        given-names: 盎然
+    orcid: https://orcid.org/0009-0006-3366-6054
+    email: haangyeon@snnu.edu.cn
+    affiliation: School of Chemistry & Chemical Engineering, Shaanxi Normal University
+    affiliation-place: Xi'an 710119, Shaanxi, China
+  - family-names: Xia
+    given-names: Yemao
+    name-variant:
+      - family-names: 夏
+        given-names: 业茂
+    orcid: https://orcid.org/0000-0001-7818-9825
+    email: ymxia@nju.edu.cn
+    affiliation: College of Science, Nanjing Forestry University
+    affiliation-place: Nanjing 210037, Jiangsu, China
+  - family-names: Wang
+    given-names: Changwei
+    name-variant:
+      - family-names: 王
+        given-names: 长崴
+    orcid: https://orcid.org/0000-0001-5685-2403
+    email: snnu.changweiwang@snnu.edu.cn
+    affiliation: School of Chemistry & Chemical Engineering, Shaanxi Normal University
+    affiliation-place: Xi'an 710119, Shaanxi, China
+version: 0.2.0
+date-released: 2026-12-23
+license: Apache-2.0
+repository-type: code
+repository-code: https://github.com/Haangyeon/nlcsplit-vv10
+# Zenodo concept DOI (resolves to all versions; initial archive export-20261113: 10.5281/zenodo.24187761).
+doi: 10.5281/zenodo.24187760
+keywords:
+  - nonlocal correlation
+  - VV10
+  - energy decomposition
+  - PySCF

@@ -1,0 +1,32 @@
+# artifact_kind=wo2_multifunc_s22
+# start_utc=2026-11-27T12:59:56Z
+# python=3.10.19 numpy=2.2.5 pyscf=2.12.1
+# fast_c_kernel=enabled
+# basis=6-31g* level=1 geometry_source=<CLUSTER_HOME>/nlc_wo_run/scratch/lit/s22
+
+=== PREFLIGHT CONTROL GATE ===
+  [CTRL-1] wb97x_v (H2O)2: dE_NLC=-0.593495 (err 1.74e-14), P_frz(becke)=-0.600986 (err 2.29e-04)
+  [CTRL-2] wb97m_v (H2O)2: dE_NLC=-0.596907 vs ORCA -0.5965 (diff 0.0004); (CH4)2: dE_NLC=-0.519540 vs ORCA -0.5188 (diff 0.0007)
+=== PREFLIGHT PASSED ===
+
+=== FUNCTIONAL: wb97m_v ===
+  wb97m_v  水二聚体       ((H2O)2            ) dE_int= -7.930 dE_xc= -3.909 dE_NLC= -0.597 dE_xc_rest= -3.312 share= 15.3%                   P_frz(becke)= -0.604 P/dsup= 1.01 span_fam=0.0433 span_all6=0.0433 kdiff=5.7e-06 clos=1.5e-16
+  wb97m_v  氨二聚体       ((NH3)2            ) dE_int= -5.347 dE_xc= -0.750 dE_NLC= -0.683 dE_xc_rest= -0.067 share= 91.1%                   P_frz(becke)= -0.652 P/dsup= 0.95 span_fam=0.0284 span_all6=0.0332 kdiff=1.0e-05 clos=1.8e-16
+  wb97m_v  甲烷二聚体      ((CH4)2            ) dE_int= -0.681 dE_xc= -0.101 dE_NLC= -0.520 dE_xc_rest= +0.419 share=n/a (denominator-cancel) P_frz(becke)= -0.477 P/dsup= 0.92 span_fam=0.0034 span_all6=0.0088 kdiff=2.0e-05 clos=2.0e-16
+  wb97m_v  苯二聚体(A)    (benzene dimer A   ) dE_int= -4.119 dE_xc= -4.262 dE_NLC= -4.398 dE_xc_rest= +0.136 share=103.2%                   P_frz(becke)= -4.055 P/dsup= 0.92 span_fam=0.0277 span_all6=0.0618 kdiff=2.8e-05 clos=7.2e-15
+  wb97m_v  苯二聚体(B)    (benzene dimer B   ) dE_int= -3.375 dE_xc= -4.302 dE_NLC= -2.411 dE_xc_rest= -1.891 share= 56.1%                   P_frz(becke)= -2.388 P/dsup= 0.99 span_fam=0.2225 span_all6=0.2408 kdiff=3.0e-05 clos=7.3e-15
+  wb97m_v  苯-水        (benzene···H2O     ) dE_int= -4.411 dE_xc= -3.929 dE_NLC= -1.273 dE_xc_rest= -2.656 share= 32.4%                   P_frz(becke)= -1.373 P/dsup= 1.08 span_fam=0.2507 span_all6=0.2792 kdiff=2.0e-05 clos=1.9e-15
+  wb97m_v  苯-氨        (benzene···NH3     ) dE_int= -2.993 dE_xc= -2.727 dE_NLC= -1.342 dE_xc_rest= -1.385 share= 49.2%                   P_frz(becke)= -1.404 P/dsup= 1.05 span_fam=0.2254 span_all6=0.2413 kdiff=2.1e-05 clos=2.2e-15
+  wb97m_v  苯-甲烷       (benzene···CH4     ) dE_int= -1.890 dE_xc= -2.078 dE_NLC= -1.416 dE_xc_rest= -0.662 share= 68.1%                   P_frz(becke)= -1.452 P/dsup= 1.03 span_fam=0.2173 span_all6=0.2481 kdiff=2.7e-05 clos=2.0e-15
+
+=== FUNCTIONAL: b97m_v ===
+  b97m_v   水二聚体       ((H2O)2            ) dE_int= -7.470 dE_xc= -4.066 dE_NLC= -0.587 dE_xc_rest= -3.479 share= 14.4%                   P_frz(becke)= -0.595 P/dsup= 1.01 span_fam=0.0427 span_all6=0.0427 kdiff=5.6e-06 clos=1.6e-16
+  b97m_v   氨二聚体       ((NH3)2            ) dE_int= -5.118 dE_xc= -0.540 dE_NLC= -0.674 dE_xc_rest= +0.134 share=124.9%                   P_frz(becke)= -0.644 P/dsup= 0.96 span_fam=0.0278 span_all6=0.0327 kdiff=1.0e-05 clos=2.0e-16
+  b97m_v   甲烷二聚体      ((CH4)2            ) dE_int= -0.538 dE_xc= +0.020 dE_NLC= -0.516 dE_xc_rest= +0.537 share=n/a (denominator-cancel) P_frz(becke)= -0.473 P/dsup= 0.92 span_fam=0.0034 span_all6=0.0087 kdiff=2.0e-05 clos=2.0e-16
+  b97m_v   苯二聚体(A)    (benzene dimer A   ) dE_int= -3.360 dE_xc= -3.893 dE_NLC= -4.328 dE_xc_rest= +0.435 share=111.2%                   P_frz(becke)= -3.992 P/dsup= 0.92 span_fam=0.0271 span_all6=0.0605 kdiff=2.8e-05 clos=7.1e-15
+  b97m_v   苯二聚体(B)    (benzene dimer B   ) dE_int= -3.004 dE_xc= -4.380 dE_NLC= -2.371 dE_xc_rest= -2.008 share= 54.1%                   P_frz(becke)= -2.349 P/dsup= 0.99 span_fam=0.2171 span_all6=0.2349 kdiff=2.9e-05 clos=7.4e-15
+  b97m_v   苯-水        (benzene···H2O     ) dE_int= -4.163 dE_xc= -3.672 dE_NLC= -1.257 dE_xc_rest= -2.415 share= 34.2%                   P_frz(becke)= -1.352 P/dsup= 1.08 span_fam=0.2448 span_all6=0.2726 kdiff=1.9e-05 clos=1.9e-15
+  b97m_v   苯-氨        (benzene···NH3     ) dE_int= -2.765 dE_xc= -2.568 dE_NLC= -1.324 dE_xc_rest= -1.244 share= 51.6%                   P_frz(becke)= -1.383 P/dsup= 1.04 span_fam=0.2202 span_all6=0.2358 kdiff=2.0e-05 clos=2.2e-15
+  b97m_v   苯-甲烷       (benzene···CH4     ) dE_int= -1.702 dE_xc= -2.090 dE_NLC= -1.397 dE_xc_rest= -0.693 share= 66.8%                   P_frz(becke)= -1.431 P/dsup= 1.02 span_fam=0.2120 span_all6=0.2421 kdiff=2.6e-05 clos=2.1e-15
+
+# exit=0 at 2026-11-27T13:34:02Z

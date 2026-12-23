@@ -1,0 +1,23 @@
+# artifact_kind=wo5_large_and_basis
+# start_utc=2026-12-05T11:55:32Z
+# python=3.10.18 numpy=2.2.6 pyscf=2.12.1
+# omp_threads=24 xc=wb97x_v b=6.0 C=0.01
+
+=== PART A: LARGE EXTENDED DIMERS (wB97X-V / 6-31G* / level=1, 61 bins to 15 A + tail) ===
+  S22_14_IndBz_stack   natm=28 n_kept= 91436 dE_NLC= -6.388 E_AB(B)= -5.897 P/d=0.92 [<3.5:68.6% 3.5-5:27.5% >=5: 3.9%] span4=0.0409 span6=0.0990 L1(<4.5)= 99.6% asymp_span(>=5)=0.0001 kdiff=2.8e-05 scf=411.0s kern=15.12s
+  S22_07_AT_WC         natm=30 n_kept=106047 dE_NLC= -3.323 E_AB(B)= -3.357 P/d=1.01 [<3.5:72.6% 3.5-5:18.7% >=5: 8.7%] span4=0.2665 span6=0.2665 L1(<4.5)= 99.5% asymp_span(>=5)=0.0011 kdiff=2.0e-05 scf=531.9s kern=19.55s
+  S22_15_AT_stack      natm=30 n_kept=104682 dE_NLC= -9.510 E_AB(B)= -8.746 P/d=0.92 [<3.5:72.5% 3.5-5:24.5% >=5: 3.0%] span4=0.0381 span6=0.1370 L1(<4.5)= 99.5% asymp_span(>=5)=0.0003 kdiff=1.7e-05 scf=539.5s kern=20.14s
+  ADIM6_AD5_pentane    natm=34 n_kept= 93136 dE_NLC= -4.048 E_AB(B)= -3.668 P/d=0.91 [<3.5:63.4% 3.5-5:30.0% >=5: 6.6%] span4=0.0387 span6=0.0942 L1(<4.5)= 99.3% asymp_span(>=5)=0.0003 kdiff=3.0e-05 scf=350.1s kern=16.09s
+  ADIM6_AD7_heptane    natm=46 n_kept=127536 dE_NLC= -6.203 E_AB(B)= -5.625 P/d=0.91 [<3.5:62.3% 3.5-5:29.8% >=5: 7.9%] span4=0.0637 span6=0.1504 L1(<4.5)= 99.4% asymp_span(>=5)=0.0005 kdiff=3.5e-05 scf=616.9s kern=28.88s
+
+=== PART B: PRODUCTION BASIS & GRID (wB97X-V / def2-TZVP / level=2, 8 core S22 complexes) ===
+  (H2O)2             natm= 6 nao= 86 n_kept= 39941 dE_NLC= -0.613 E_AB(B)= -0.619 P/d=1.01 [<3.5:95.3% 3.5-5: 4.7% >=5: 0.0%] span4=0.0424 span6=0.0436 L1(<4.5)=100.0% asymp_span(>=5)=0.0000 kdiff=7.9e-06 scf=19.4s kern=2.81s
+  (NH3)2             natm= 8 nao= 98 n_kept= 48968 dE_NLC= -0.693 E_AB(B)= -0.667 P/d=0.96 [<3.5:90.2% 3.5-5: 9.5% >=5: 0.2%] span4=0.0302 span6=0.0389 L1(<4.5)=100.0% asymp_span(>=5)=0.0000 kdiff=1.5e-05 scf=30.7s kern=4.46s
+  (CH4)2             natm=10 nao=110 n_kept= 57704 dE_NLC= -0.532 E_AB(B)= -0.488 P/d=0.92 [<3.5:77.0% 3.5-5:21.6% >=5: 1.4%] span4=0.0034 span6=0.0143 L1(<4.5)= 99.9% asymp_span(>=5)=0.0000 kdiff=2.1e-05 scf=36.4s kern=6.13s
+  benzene dimer A    natm=24 nao=444 n_kept=165748 dE_NLC= -4.518 E_AB(B)= -4.179 P/d=0.93 [<3.5:67.6% 3.5-5:28.2% >=5: 4.2%] span4=0.0319 span6=0.1019 L1(<4.5)= 98.3% asymp_span(>=5)=0.0010 kdiff=3.3e-05 scf=375.0s kern=48.89s
+  benzene dimer B    natm=24 nao=444 n_kept=166920 dE_NLC= -2.526 E_AB(B)= -2.494 P/d=0.99 [<3.5:64.2% 3.5-5:26.8% >=5: 9.0%] span4=0.2296 span6=0.2296 L1(<4.5)= 97.6% asymp_span(>=5)=0.0029 kdiff=3.7e-05 scf=355.7s kern=50.02s
+  benzene...H2O      natm=15 nao=265 n_kept=103344 dE_NLC= -1.373 E_AB(B)= -1.474 P/d=1.07 [<3.5:81.1% 3.5-5:18.1% >=5: 0.8%] span4=0.2837 span6=0.3057 L1(<4.5)= 99.6% asymp_span(>=5)=0.0002 kdiff=2.3e-05 scf=137.2s kern=19.29s
+  benzene...NH3      natm=16 nao=271 n_kept=107890 dE_NLC= -1.427 E_AB(B)= -1.490 P/d=1.04 [<3.5:76.0% 3.5-5:22.4% >=5: 1.6%] span4=0.2496 span6=0.2645 L1(<4.5)= 99.6% asymp_span(>=5)=0.0003 kdiff=2.7e-05 scf=146.2s kern=21.09s
+  benzene...CH4      natm=17 nao=277 n_kept=112477 dE_NLC= -1.478 E_AB(B)= -1.516 P/d=1.03 [<3.5:72.4% 3.5-5:25.0% >=5: 2.6%] span4=0.2317 span6=0.2588 L1(<4.5)= 99.5% asymp_span(>=5)=0.0003 kdiff=3.3e-05 scf=131.2s kern=23.80s
+
+# exit=0 at 2026-12-05T13:16:45Z

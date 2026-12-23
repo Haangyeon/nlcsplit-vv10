@@ -1,0 +1,1068 @@
+{
+  "meta": {
+    "artifact_kind": "fixed_density_b_sweep_control",
+    "utc": "2026-12-06T20:07:15Z",
+    "python": "3.10.18",
+    "numpy": "2.2.6",
+    "pyscf": "2.12.1",
+    "fixed_density_xc": "wb97x_v",
+    "basis": "6-31g*",
+    "level": 1
+  },
+  "summary": {
+    "pure_b_5_9_to_15_7_min_ratio": 6.494495452401835,
+    "pure_b_5_9_to_15_7_max_ratio": 13.699382841662601,
+    "pure_b_6_0_to_15_7_min_ratio": 6.309055631193517,
+    "pure_b_6_0_to_15_7_max_ratio": 13.15589228257715
+  },
+  "systems": [
+    {
+      "system": "(H2O)2",
+      "name_zh": "水二聚体",
+      "natm": 6,
+      "n_kept": 18295,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.6156290525285779,
+          "short_lt_3_5_pct": 95.61882302472782,
+          "long_ge_5_0_pct": 0.01988417977130464,
+          "span_becke4_kcal": 0.04504249119316206,
+          "span_all6_kcal": 0.04504249119316206,
+          "l1_lt_4_5_pct_all6": 99.99964271647018,
+          "asymp_span_ge_5_0_all6": 1.0112838958874649e-08,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.6156290525285779,
+            "becke-becke-rad": -0.5705865613354159,
+            "becke-treutler": -0.5882600209018405,
+            "stratmann": -0.6134378818118731,
+            "voronoi": -0.597512920050679,
+            "hirshfeld-spherical": -0.6126935497796687
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.60098617635152,
+          "short_lt_3_5_pct": 95.55146369532581,
+          "long_ge_5_0_pct": 0.020272960640895215,
+          "span_becke4_kcal": 0.04327288678326768,
+          "span_all6_kcal": 0.04327288678326768,
+          "l1_lt_4_5_pct_all6": 99.99963183827214,
+          "asymp_span_ge_5_0_all6": 1.00725612165245e-08,
+          "kdiff_vs_pyscf_kcal": 5.692793918671906e-06,
+          "schemes_e_ab_kcal": {
+            "becke": -0.60098617635152,
+            "becke-becke-rad": -0.5577132895682524,
+            "becke-treutler": -0.5746925425798215,
+            "stratmann": -0.5988823973706852,
+            "voronoi": -0.5835891205497654,
+            "hirshfeld-spherical": -0.5981650243388887
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.5601896661233232,
+          "short_lt_3_5_pct": 95.35126062836945,
+          "long_ge_5_0_pct": 0.021445380347502735,
+          "span_becke4_kcal": 0.038484542830296564,
+          "span_all6_kcal": 0.038484542830296564,
+          "l1_lt_4_5_pct_all6": 99.99959834283455,
+          "asymp_span_ge_5_0_all6": 9.953762901765352e-09,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.5601896661233232,
+            "becke-becke-rad": -0.5217051232930269,
+            "becke-treutler": -0.5368057860281064,
+            "stratmann": -0.5583217112809673,
+            "voronoi": -0.54473261486857,
+            "hirshfeld-spherical": -0.5576814609661775
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.27823484102230744,
+          "short_lt_3_5_pct": 93.10033009539308,
+          "long_ge_5_0_pct": 0.03651805563998004,
+          "span_becke4_kcal": 0.01183177303497357,
+          "span_all6_kcal": 0.01183177303497357,
+          "l1_lt_4_5_pct_all6": 99.99908789163685,
+          "asymp_span_ge_5_0_all6": 8.661392404050961e-09,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.27823484102230744,
+            "becke-becke-rad": -0.26640306798733393,
+            "becke-treutler": -0.2710443326559933,
+            "stratmann": -0.2776620616223244,
+            "voronoi": -0.27344052900584814,
+            "hirshfeld-spherical": -0.2775385206872174
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.13097246580602534,
+          "short_lt_3_5_pct": 90.2963494068002,
+          "long_ge_5_0_pct": 0.06111819077848912,
+          "span_becke4_kcal": 0.003313513550354058,
+          "span_all6_kcal": 0.003313513550354058,
+          "l1_lt_4_5_pct_all6": 99.99801831006107,
+          "asymp_span_ge_5_0_all6": 7.099757567415694e-09,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.13097246580602534,
+            "becke-becke-rad": -0.1276589522556713,
+            "becke-treutler": -0.12895826392025084,
+            "stratmann": -0.13080928000506675,
+            "voronoi": -0.1295810331903824,
+            "hirshfeld-spherical": -0.13083155926628254
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -0.13346526718737034,
+          "short_lt_3_5_pct": 90.14406710559162,
+          "long_ge_5_0_pct": 0.06440057735298753,
+          "span_becke4_kcal": 0.0033196664743638526,
+          "span_all6_kcal": 0.0033196664743638526,
+          "l1_lt_4_5_pct_all6": 99.9978944218775,
+          "asymp_span_ge_5_0_all6": 7.679694230411783e-09,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.13346526718737034,
+            "becke-becke-rad": -0.13014560071300652,
+            "becke-treutler": -0.13144744157577912,
+            "stratmann": -0.13330161154616654,
+            "voronoi": -0.13206858050203635,
+            "hirshfeld-spherical": -0.13332697648391223
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 13.593573863112509,
+      "ratio_b60_to_b157_fixedC": 13.059517073242045,
+      "ratio_b59_to_b157_c93": 13.568378492539239
+    },
+    {
+      "system": "(NH3)2",
+      "name_zh": "氨二聚体",
+      "natm": 8,
+      "n_kept": 22604,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.6634164333717528,
+          "short_lt_3_5_pct": 90.72658283068635,
+          "long_ge_5_0_pct": 0.19291918916731204,
+          "span_becke4_kcal": 0.029453838842656954,
+          "span_all6_kcal": 0.0345005643248012,
+          "l1_lt_4_5_pct_all6": 99.99518840042622,
+          "asymp_span_ge_5_0_all6": 1.3130595918941015e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.6634164333717528,
+            "becke-becke-rad": -0.6339625945290959,
+            "becke-treutler": -0.6441006742140263,
+            "stratmann": -0.6620997729026696,
+            "voronoi": -0.6542956690456003,
+            "hirshfeld-spherical": -0.6684631588538972
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.6485559538053621,
+          "short_lt_3_5_pct": 90.60283431836588,
+          "long_ge_5_0_pct": 0.1962576260152332,
+          "span_becke4_kcal": 0.02835696664854115,
+          "span_all6_kcal": 0.033178301666834775,
+          "l1_lt_4_5_pct_all6": 99.99504526987741,
+          "asymp_span_ge_5_0_all6": 1.3073994758008335e-07,
+          "kdiff_vs_pyscf_kcal": 9.799871467378931e-06,
+          "schemes_e_ab_kcal": {
+            "becke": -0.6485559538053621,
+            "becke-becke-rad": -0.6201989871568212,
+            "becke-treutler": -0.629958545466371,
+            "stratmann": -0.6472899653372659,
+            "voronoi": -0.6397937722643429,
+            "hirshfeld-spherical": -0.653377288823656
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.6069778384573545,
+          "short_lt_3_5_pct": 90.23635541347389,
+          "long_ge_5_0_pct": 0.20628476352784805,
+          "span_becke4_kcal": 0.02537797472757186,
+          "span_all6_kcal": 0.029597258497773726,
+          "l1_lt_4_5_pct_all6": 99.99460542313646,
+          "asymp_span_ge_5_0_all6": 1.2906301808919898e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.6069778384573545,
+            "becke-becke-rad": -0.5815998637297827,
+            "becke-treutler": -0.5903314357968042,
+            "stratmann": -0.605849012573855,
+            "voronoi": -0.5991838404474763,
+            "hirshfeld-spherical": -0.6111971222275564
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.3115415211305624,
+          "short_lt_3_5_pct": 86.2315352667787,
+          "long_ge_5_0_pct": 0.3307629755027179,
+          "span_becke4_kcal": 0.008340721170421339,
+          "span_all6_kcal": 0.00946865258318691,
+          "l1_lt_4_5_pct_all6": 99.98802630717664,
+          "asymp_span_ge_5_0_all6": 1.1071408192358037e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.3115415211305624,
+            "becke-becke-rad": -0.303200799960141,
+            "becke-treutler": -0.3060581746600656,
+            "stratmann": -0.31118144708579415,
+            "voronoi": -0.3090970496956782,
+            "hirshfeld-spherical": -0.3126694525433279
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.15019199634957314,
+          "short_lt_3_5_pct": 81.47665556670489,
+          "long_ge_5_0_pct": 0.520996509995196,
+          "span_becke4_kcal": 0.002524837165332333,
+          "span_all6_kcal": 0.0028067264869730546,
+          "l1_lt_4_5_pct_all6": 99.97471950589308,
+          "asymp_span_ge_5_0_all6": 8.90651247844633e-08,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.15019199634957314,
+            "becke-becke-rad": -0.1476671591842408,
+            "becke-treutler": -0.1485270862771818,
+            "stratmann": -0.1500853519670823,
+            "voronoi": -0.14947422483432377,
+            "hirshfeld-spherical": -0.15047388567121384
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -0.15304114735045243,
+          "short_lt_3_5_pct": 81.28180920158984,
+          "long_ge_5_0_pct": 0.5409443639393847,
+          "span_becke4_kcal": 0.0025394945907704913,
+          "span_all6_kcal": 0.002820256909770752,
+          "l1_lt_4_5_pct_all6": 99.97310814046864,
+          "asymp_span_ge_5_0_all6": 9.656001532544738e-08,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.15304114735045243,
+            "becke-becke-rad": -0.150501652759682,
+            "becke-treutler": -0.15136636521429342,
+            "stratmann": -0.15293399597890664,
+            "voronoi": -0.15232033038911894,
+            "hirshfeld-spherical": -0.15332190966945275
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 11.665638975486198,
+      "ratio_b60_to_b157_fixedC": 11.231206130003494,
+      "ratio_b59_to_b157_c93": 11.59830737568949
+    },
+    {
+      "system": "(CH4)2",
+      "name_zh": "甲烷二聚体",
+      "natm": 10,
+      "n_kept": 26536,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.483494994437331,
+          "short_lt_3_5_pct": 77.24226528798812,
+          "long_ge_5_0_pct": 1.31217871966601,
+          "span_becke4_kcal": 0.0035403609615411447,
+          "span_all6_kcal": 0.009087309204635852,
+          "l1_lt_4_5_pct_all6": 99.96995285718869,
+          "asymp_span_ge_5_0_all6": 2.980351112066154e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.483494994437331,
+            "becke-becke-rad": -0.48604210343559073,
+            "becke-treutler": -0.48250174247404964,
+            "stratmann": -0.48326087936983503,
+            "voronoi": -0.479653688488836,
+            "hirshfeld-spherical": -0.48874099769347185
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.47461399651070185,
+          "short_lt_3_5_pct": 77.0420334326611,
+          "long_ge_5_0_pct": 1.3287967427118084,
+          "span_becke4_kcal": 0.003399905527848135,
+          "span_all6_kcal": 0.00874422355248794,
+          "l1_lt_4_5_pct_all6": 99.96909254172283,
+          "asymp_span_ge_5_0_all6": 2.965408016277621e-07,
+          "kdiff_vs_pyscf_kcal": 2.0220587801915207e-05,
+          "schemes_e_ab_kcal": {
+            "becke": -0.47461399651070185,
+            "becke-becke-rad": -0.47705571015988507,
+            "becke-treutler": -0.4736558046320369,
+            "stratmann": -0.47438825057422224,
+            "voronoi": -0.4709154000182906,
+            "hirshfeld-spherical": -0.47965962357077846
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.44947658433689247,
+          "short_lt_3_5_pct": 76.4537936981438,
+          "long_ge_5_0_pct": 1.3783771037652433,
+          "span_becke4_kcal": 0.003020294214663821,
+          "span_all6_kcal": 0.007813627888066776,
+          "l1_lt_4_5_pct_all6": 99.96645518104448,
+          "asymp_span_ge_5_0_all6": 2.9212225339733666e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.44947658433689247,
+            "becke-becke-rad": -0.4516342954412758,
+            "becke-treutler": -0.44861400122661194,
+            "stratmann": -0.4492736338438725,
+            "voronoi": -0.446165498207256,
+            "hirshfeld-spherical": -0.45397912609532287
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.2559264661315494,
+          "short_lt_3_5_pct": 70.41054605545553,
+          "long_ge_5_0_pct": 1.9615814440398256,
+          "span_becke4_kcal": 0.0009219516750257895,
+          "span_all6_kcal": 0.0025352055025639753,
+          "l1_lt_4_5_pct_all6": 99.92796704910069,
+          "asymp_span_ge_5_0_all6": 2.4461091825342396e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.2559264661315494,
+            "becke-becke-rad": -0.25654815381187124,
+            "becke-treutler": -0.25562620213684545,
+            "stratmann": -0.2558565937240704,
+            "voronoi": -0.25483069982981355,
+            "hirshfeld-spherical": -0.2573659053323776
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.13449731056761127,
+          "short_lt_3_5_pct": 63.91356944144285,
+          "long_ge_5_0_pct": 2.777497730874561,
+          "span_becke4_kcal": 0.00025843215000709296,
+          "span_all6_kcal": 0.0007605281612530213,
+          "l1_lt_4_5_pct_all6": 99.8541395404529,
+          "asymp_span_ge_5_0_all6": 1.90525547317643e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.13449731056761127,
+            "becke-becke-rad": -0.13465935854152483,
+            "becke-treutler": -0.13440092639151774,
+            "stratmann": -0.13447506421676558,
+            "voronoi": -0.13416072966465206,
+            "hirshfeld-spherical": -0.13492125782590506
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -0.1374536671277172,
+          "short_lt_3_5_pct": 63.72490200832134,
+          "long_ge_5_0_pct": 2.8363136029092866,
+          "span_becke4_kcal": 0.0002589014869047723,
+          "span_all6_kcal": 0.0007646332546703827,
+          "l1_lt_4_5_pct_all6": 99.84533967259415,
+          "asymp_span_ge_5_0_all6": 2.063738909850038e-07,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.1374536671277172,
+            "becke-becke-rad": -0.1376153332789962,
+            "becke-treutler": -0.13735643179209145,
+            "stratmann": -0.1374312304182385,
+            "voronoi": -0.13711476035732856,
+            "hirshfeld-spherical": -0.13787939361199894
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 13.699382841662601,
+      "ratio_b60_to_b157_fixedC": 13.15589228257715,
+      "ratio_b59_to_b157_c93": 13.674548585514072
+    },
+    {
+      "system": "benzene dimer A",
+      "name_zh": "苯二聚体(A)",
+      "natm": 24,
+      "n_kept": 77072,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -4.106880330937342,
+          "short_lt_3_5_pct": 67.87085526118932,
+          "long_ge_5_0_pct": 4.025080365596404,
+          "span_becke4_kcal": 0.02819781716422387,
+          "span_all6_kcal": 0.06354494301921765,
+          "l1_lt_4_5_pct_all6": 97.93340038155604,
+          "asymp_span_ge_5_0_all6": 0.0007662942368817094,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -4.106880330937342,
+            "becke-becke-rad": -4.083446362505403,
+            "becke-treutler": -4.078682513773116,
+            "stratmann": -4.105616305287918,
+            "voronoi": -4.110083993486577,
+            "hirshfeld-spherical": -4.142227456792333
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -4.033352043173395,
+          "short_lt_3_5_pct": 67.59996240570112,
+          "long_ge_5_0_pct": 4.073692142080394,
+          "span_becke4_kcal": 0.027391074521220915,
+          "span_all6_kcal": 0.061343656080373954,
+          "l1_lt_4_5_pct_all6": 97.88951260495206,
+          "asymp_span_ge_5_0_all6": 0.0007597697201972564,
+          "kdiff_vs_pyscf_kcal": 2.6125492726084693e-05,
+          "schemes_e_ab_kcal": {
+            "becke": -4.033352043173395,
+            "becke-becke-rad": -4.010477773599992,
+            "becke-treutler": -4.005960968652175,
+            "stratmann": -4.032128656531772,
+            "voronoi": -4.036516702043012,
+            "hirshfeld-spherical": -4.067304624732548
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -3.825289667260164,
+          "short_lt_3_5_pct": 66.80671657562308,
+          "long_ge_5_0_pct": 4.218220653760607,
+          "span_becke4_kcal": 0.02515608359422572,
+          "span_all6_kcal": 0.05533806160280008,
+          "l1_lt_4_5_pct_all6": 97.75740728314918,
+          "asymp_span_ge_5_0_all6": 0.0007406682363667871,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -3.825289667260164,
+            "becke-becke-rad": -3.8039902526789833,
+            "becke-treutler": -3.8001335836659385,
+            "stratmann": -3.8241778541502303,
+            "voronoi": -3.828331700556332,
+            "hirshfeld-spherical": -3.8554716452687394
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -2.2220517354849134,
+          "short_lt_3_5_pct": 58.887049845705036,
+          "long_ge_5_0_pct": 5.8649290938322105,
+          "span_becke4_kcal": 0.010523967579212368,
+          "span_all6_kcal": 0.019788398080295533,
+          "l1_lt_4_5_pct_all6": 96.1123336162903,
+          "asymp_span_ge_5_0_all6": 0.000552486966351573,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -2.2220517354849134,
+            "becke-becke-rad": -2.2120915257845124,
+            "becke-treutler": -2.2115277679057015,
+            "stratmann": -2.221627835587289,
+            "voronoi": -2.223730551823251,
+            "hirshfeld-spherical": -2.2313161659859966
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.203897839884238,
+          "short_lt_3_5_pct": 50.850056074407625,
+          "long_ge_5_0_pct": 8.027753232521265,
+          "span_becke4_kcal": 0.004100621998275544,
+          "span_all6_kcal": 0.006695812318453509,
+          "l1_lt_4_5_pct_all6": 93.69926694659935,
+          "asymp_span_ge_5_0_all6": 0.00037342889963926096,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.203897839884238,
+            "becke-becke-rad": -1.1997972178859624,
+            "becke-treutler": -1.199911118460507,
+            "stratmann": -1.2037492175756992,
+            "voronoi": -1.2046146957420152,
+            "hirshfeld-spherical": -1.206493030204416
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -1.2243392830039506,
+          "short_lt_3_5_pct": 50.67323037973519,
+          "long_ge_5_0_pct": 8.131892831858844,
+          "span_becke4_kcal": 0.004159060745509091,
+          "span_all6_kcal": 0.0067597587557512995,
+          "l1_lt_4_5_pct_all6": 93.58327353688458,
+          "asymp_span_ge_5_0_all6": 0.0003891128255528731,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.2243392830039506,
+            "becke-becke-rad": -1.2201802222584415,
+            "becke-treutler": -1.2203068581393863,
+            "stratmann": -1.2241892935092076,
+            "voronoi": -1.2250624504607093,
+            "hirshfeld-spherical": -1.2269399810141928
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 6.876473173114236,
+      "ratio_b60_to_b157_fixedC": 6.679736521127728,
+      "ratio_b59_to_b157_c93": 6.779852204532374
+    },
+    {
+      "system": "benzene dimer B",
+      "name_zh": "苯二聚体(B)",
+      "natm": 24,
+      "n_kept": 77462,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -2.413335348790199,
+          "short_lt_3_5_pct": 64.32953086348272,
+          "long_ge_5_0_pct": 8.917186464630804,
+          "span_becke4_kcal": 0.22674001388039944,
+          "span_all6_kcal": 0.24508305412434206,
+          "l1_lt_4_5_pct_all6": 97.7665274307744,
+          "asymp_span_ge_5_0_all6": 0.0026975747197627853,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -2.413335348790199,
+            "becke-becke-rad": -2.1865953349097995,
+            "becke-treutler": -2.2588846856155342,
+            "stratmann": -2.40754028153835,
+            "voronoi": -2.431678389034142,
+            "hirshfeld-spherical": -2.329689374821176
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -2.369856739391415,
+          "short_lt_3_5_pct": 63.99712764766133,
+          "long_ge_5_0_pct": 9.029762269751268,
+          "span_becke4_kcal": 0.21951368483855926,
+          "span_all6_kcal": 0.23729056884599053,
+          "l1_lt_4_5_pct_all6": 97.71972155099093,
+          "asymp_span_ge_5_0_all6": 0.0026743094547468926,
+          "kdiff_vs_pyscf_kcal": 2.7642024241025813e-05,
+          "schemes_e_ab_kcal": {
+            "becke": -2.369856739391415,
+            "becke-becke-rad": -2.1503430545528555,
+            "becke-treutler": -2.220385836773375,
+            "stratmann": -2.364248907416646,
+            "voronoi": -2.387633623398846,
+            "hirshfeld-spherical": -2.288784863601589
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -2.247184016504416,
+          "short_lt_3_5_pct": 63.02467466792154,
+          "long_ge_5_0_pct": 9.363787979480792,
+          "span_becke4_kcal": 0.1996593978817116,
+          "span_all6_kcal": 0.21587209325707546,
+          "l1_lt_4_5_pct_all6": 97.57855377387426,
+          "asymp_span_ge_5_0_all6": 0.0026061764649933927,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -2.247184016504416,
+            "becke-becke-rad": -2.047524618622704,
+            "becke-treutler": -2.1113813067248013,
+            "stratmann": -2.24208991932878,
+            "voronoi": -2.2633967118797784,
+            "hirshfeld-spherical": -2.1732110670431095
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.3169734568504687,
+          "short_lt_3_5_pct": 53.41244289778316,
+          "long_ge_5_0_pct": 13.098073958082237,
+          "span_becke4_kcal": 0.07665280246575157,
+          "span_all6_kcal": 0.08290460215117568,
+          "l1_lt_4_5_pct_all6": 95.78917959528947,
+          "asymp_span_ge_5_0_all6": 0.0019338640564214304,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.3169734568504687,
+            "becke-becke-rad": -1.2403206543847172,
+            "becke-treutler": -1.2653047831604474,
+            "stratmann": -1.3150358536471871,
+            "voronoi": -1.323225256535893,
+            "hirshfeld-spherical": -1.2879405656705851
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.73287651793621,
+          "short_lt_3_5_pct": 43.89517202032958,
+          "long_ge_5_0_pct": 17.815587722918497,
+          "span_becke4_kcal": 0.026987647048488883,
+          "span_all6_kcal": 0.029129203719056362,
+          "l1_lt_4_5_pct_all6": 93.09039203546429,
+          "asymp_span_ge_5_0_all6": 0.0012944823878233425,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.73287651793621,
+            "becke-becke-rad": -0.7058888708877209,
+            "becke-treutler": -0.7147972593563034,
+            "stratmann": -0.7321971171534034,
+            "voronoi": -0.7350180746067774,
+            "hirshfeld-spherical": -0.722547177637464
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -0.7467287193237228,
+          "short_lt_3_5_pct": 43.72406397471267,
+          "long_ge_5_0_pct": 17.94536058469375,
+          "span_becke4_kcal": 0.027201976837072372,
+          "span_all6_kcal": 0.02935119379812645,
+          "l1_lt_4_5_pct_all6": 92.97940645165079,
+          "asymp_span_ge_5_0_all6": 0.0013369733055073607,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.7467287193237228,
+            "becke-becke-rad": -0.7195267424866502,
+            "becke-treutler": -0.7285020842073603,
+            "stratmann": -0.7460434042038553,
+            "voronoi": -0.7488779362847766,
+            "hirshfeld-spherical": -0.7363166268926722
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 8.401622174508736,
+      "ratio_b60_to_b157_fixedC": 8.133857851488779,
+      "ratio_b59_to_b157_c93": 8.335424121506694
+    },
+    {
+      "system": "benzene...H2O",
+      "name_zh": "苯-水",
+      "natm": 15,
+      "n_kept": 47891,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.3876039895080143,
+          "short_lt_3_5_pct": 81.02161207692191,
+          "long_ge_5_0_pct": 0.7115471013794967,
+          "span_becke4_kcal": 0.25418891450698955,
+          "span_all6_kcal": 0.28280657878148663,
+          "l1_lt_4_5_pct_all6": 99.82624715069711,
+          "asymp_span_ge_5_0_all6": 7.34797774133069e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.3876039895080143,
+            "becke-becke-rad": -1.133415075001025,
+            "becke-treutler": -1.218990124344357,
+            "stratmann": -1.3872909208699256,
+            "voronoi": -1.4162216537825114,
+            "hirshfeld-spherical": -1.3004219797710272
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.3597575411221594,
+          "short_lt_3_5_pct": 80.81071605611271,
+          "long_ge_5_0_pct": 0.721989154552569,
+          "span_becke4_kcal": 0.24681105789220048,
+          "span_all6_kcal": 0.27464335946161356,
+          "l1_lt_4_5_pct_all6": 99.82255568079796,
+          "asymp_span_ge_5_0_all6": 7.301258593562197e-05,
+          "kdiff_vs_pyscf_kcal": 1.8164955591807517e-05,
+          "schemes_e_ab_kcal": {
+            "becke": -1.3597575411221594,
+            "becke-becke-rad": -1.112946483229959,
+            "becke-treutler": -1.1961732448244666,
+            "stratmann": -1.359457080821785,
+            "voronoi": -1.3875898426915727,
+            "hirshfeld-spherical": -1.275032623659407
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.2814750430838755,
+          "short_lt_3_5_pct": 80.19000200970183,
+          "long_ge_5_0_pct": 0.7531511108886663,
+          "span_becke4_kcal": 0.22645298353882315,
+          "span_all6_kcal": 0.2521054264453533,
+          "l1_lt_4_5_pct_all6": 99.81139790622873,
+          "asymp_span_ge_5_0_all6": 7.163636164235487e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.2814750430838755,
+            "becke-becke-rad": -1.0550220595450523,
+            "becke-treutler": -1.1317443241980965,
+            "stratmann": -1.2812086173032708,
+            "voronoi": -1.3071274859904058,
+            "hirshfeld-spherical": -1.2035504348266068
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.7046679955690709,
+          "short_lt_3_5_pct": 73.73986866849948,
+          "long_ge_5_0_pct": 1.119376742757243,
+          "span_becke4_kcal": 0.09591400650269322,
+          "span_all6_kcal": 0.10711414493599347,
+          "l1_lt_4_5_pct_all6": 99.66642049983757,
+          "asymp_span_ge_5_0_all6": 5.7334329349288324e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.7046679955690709,
+            "becke-becke-rad": -0.6087539890663776,
+            "becke-treutler": -0.6426611327443288,
+            "stratmann": -0.7045885135117687,
+            "voronoi": -0.7158681340023711,
+            "hirshfeld-spherical": -0.6711063581256765
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.36466501298111054,
+          "short_lt_3_5_pct": 66.72508898680084,
+          "long_ge_5_0_pct": 1.62780819749941,
+          "span_becke4_kcal": 0.03834434525413677,
+          "span_all6_kcal": 0.04288058764240121,
+          "l1_lt_4_5_pct_all6": 99.43311089450773,
+          "asymp_span_ge_5_0_all6": 4.217635356072551e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.36466501298111054,
+            "becke-becke-rad": -0.3263206677269738,
+            "becke-treutler": -0.34038513839536616,
+            "stratmann": -0.36464390701095123,
+            "voronoi": -0.3692012553693751,
+            "hirshfeld-spherical": -0.3511367553986462
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -0.3719038122841517,
+          "short_lt_3_5_pct": 66.50206421493222,
+          "long_ge_5_0_pct": 1.675576041890391,
+          "span_becke4_kcal": 0.038853530655095114,
+          "span_all6_kcal": 0.04344776651390597,
+          "l1_lt_4_5_pct_all6": 99.40716541654747,
+          "asymp_span_ge_5_0_all6": 4.521875574911658e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.3719038122841517,
+            "becke-becke-rad": -0.3330502816290566,
+            "becke-treutler": -0.3473100696136973,
+            "stratmann": -0.37188265049095304,
+            "voronoi": -0.37649804814296256,
+            "hirshfeld-spherical": -0.3581943763781419
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 6.629110832960864,
+      "ratio_b60_to_b157_fixedC": 6.43670028152517,
+      "ratio_b59_to_b157_c93": 6.542234649495261
+    },
+    {
+      "system": "benzene...NH3",
+      "name_zh": "苯-氨",
+      "natm": 16,
+      "n_kept": 50087,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.4187358729107316,
+          "short_lt_3_5_pct": 75.8420735622237,
+          "long_ge_5_0_pct": 1.5157555051383318,
+          "span_becke4_kcal": 0.22845810564815583,
+          "span_all6_kcal": 0.24423555556448262,
+          "l1_lt_4_5_pct_all6": 99.78695687007519,
+          "asymp_span_ge_5_0_all6": 8.154121955649893e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.4187358729107316,
+            "becke-becke-rad": -1.1902777672625757,
+            "becke-treutler": -1.2660902621708707,
+            "stratmann": -1.4173001898421367,
+            "voronoi": -1.4345133228270583,
+            "hirshfeld-spherical": -1.3372440693287941
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.3910913651093606,
+          "short_lt_3_5_pct": 75.59402529995218,
+          "long_ge_5_0_pct": 1.536623667478794,
+          "span_becke4_kcal": 0.22188752285190505,
+          "span_all6_kcal": 0.23725006602847176,
+          "l1_lt_4_5_pct_all6": 99.78251943164096,
+          "asymp_span_ge_5_0_all6": 8.101331530122394e-05,
+          "kdiff_vs_pyscf_kcal": 1.9554197462650736e-05,
+          "schemes_e_ab_kcal": {
+            "becke": -1.3910913651093606,
+            "becke-becke-rad": -1.1692038422574553,
+            "becke-treutler": -1.242975514057929,
+            "stratmann": -1.3897018573142847,
+            "voronoi": -1.406453908285927,
+            "hirshfeld-spherical": -1.3118915489478147
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.3132566426716203,
+          "short_lt_3_5_pct": 74.86570478548423,
+          "long_ge_5_0_pct": 1.598766534809563,
+          "span_becke4_kcal": 0.20374452192444514,
+          "span_all6_kcal": 0.21795043938473513,
+          "l1_lt_4_5_pct_all6": 99.76911722660329,
+          "asymp_span_ge_5_0_all6": 7.945879579094803e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.3132566426716203,
+            "becke-becke-rad": -1.1095121207471752,
+            "becke-treutler": -1.1776232161073725,
+            "stratmann": -1.3119936607360883,
+            "voronoi": -1.3274625601319103,
+            "hirshfeld-spherical": -1.2404012775632625
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.7334023357726013,
+          "short_lt_3_5_pct": 67.44430396108847,
+          "long_ge_5_0_pct": 2.315742034222548,
+          "span_becke4_kcal": 0.08688358411899211,
+          "span_all6_kcal": 0.09322885872725561,
+          "l1_lt_4_5_pct_all6": 99.59616111204535,
+          "asymp_span_ge_5_0_all6": 6.335368079119982e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.7334023357726013,
+            "becke-becke-rad": -0.6465187516536093,
+            "becke-treutler": -0.6770289156750829,
+            "stratmann": -0.7329125074129769,
+            "voronoi": -0.7397476103808649,
+            "hirshfeld-spherical": -0.7019819783609897
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.38470234569954287,
+          "short_lt_3_5_pct": 59.65843259001397,
+          "long_ge_5_0_pct": 3.277490766305603,
+          "span_becke4_kcal": 0.03493048299815321,
+          "span_all6_kcal": 0.037528811186003874,
+          "l1_lt_4_5_pct_all6": 99.32082984303209,
+          "asymp_span_ge_5_0_all6": 4.639016419019995e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.38470234569954287,
+            "becke-becke-rad": -0.3497718627013897,
+            "becke-treutler": -0.36256989627556024,
+            "stratmann": -0.3845221600543207,
+            "voronoi": -0.38730067388739364,
+            "hirshfeld-spherical": -0.37202727062540575
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -0.3922160927923709,
+          "short_lt_3_5_pct": 59.454045776501076,
+          "long_ge_5_0_pct": 3.3515625232072077,
+          "span_becke4_kcal": 0.03539391511053558,
+          "span_all6_kcal": 0.038020350218662846,
+          "l1_lt_4_5_pct_all6": 99.29027605624185,
+          "asymp_span_ge_5_0_all6": 4.9689606373644335e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.3922160927923709,
+            "becke-becke-rad": -0.3568221776818353,
+            "becke-treutler": -0.36979876176848503,
+            "stratmann": -0.3920338032849876,
+            "voronoi": -0.39484252790049823,
+            "hirshfeld-spherical": -0.3793742486044912
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 6.540364920239852,
+      "ratio_b60_to_b157_fixedC": 6.352260369936377,
+      "ratio_b59_to_b157_c93": 6.454728303853323
+    },
+    {
+      "system": "benzene...CH4",
+      "name_zh": "苯-甲烷",
+      "natm": 17,
+      "n_kept": 52040,
+      "sweep": {
+        "b5.9_C0.0100": {
+          "b": 5.9,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.4708048399259517,
+          "short_lt_3_5_pct": 72.3857269801696,
+          "long_ge_5_0_pct": 2.4748407506593693,
+          "span_becke4_kcal": 0.2205740301820318,
+          "span_all6_kcal": 0.25173735444722034,
+          "l1_lt_4_5_pct_all6": 99.76612557521395,
+          "asymp_span_ge_5_0_all6": 9.895094175255137e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.4708048399259517,
+            "becke-becke-rad": -1.2502308097439196,
+            "becke-treutler": -1.3223663122894176,
+            "stratmann": -1.468595918087821,
+            "voronoi": -1.50196816419114,
+            "hirshfeld-spherical": -1.3906012318552212
+          }
+        },
+        "b6.0_C0.0100": {
+          "b": 6.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.4424381842017697,
+          "short_lt_3_5_pct": 72.11314089518558,
+          "long_ge_5_0_pct": 2.508078551179286,
+          "span_becke4_kcal": 0.21427589524300017,
+          "span_all6_kcal": 0.24452569637028687,
+          "l1_lt_4_5_pct_all6": 99.76128059887046,
+          "asymp_span_ge_5_0_all6": 9.830521339874304e-05,
+          "kdiff_vs_pyscf_kcal": 2.5147998125671214e-05,
+          "schemes_e_ab_kcal": {
+            "becke": -1.4424381842017697,
+            "becke-becke-rad": -1.2281622889587689,
+            "becke-treutler": -1.2983877573300544,
+            "stratmann": -1.440298350047711,
+            "voronoi": -1.4726879853290564,
+            "hirshfeld-spherical": -1.364490619326309
+          }
+        },
+        "b6.3_C0.0100": {
+          "b": 6.3,
+          "C": 0.01,
+          "e_ab_becke_kcal": -1.3625286737676106,
+          "short_lt_3_5_pct": 71.3137920740389,
+          "long_ge_5_0_pct": 2.6069712538468868,
+          "span_becke4_kcal": 0.19687319319218766,
+          "span_all6_kcal": 0.22459921327351928,
+          "l1_lt_4_5_pct_all6": 99.74664618940079,
+          "asymp_span_ge_5_0_all6": 9.640401968854379e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -1.3625286737676106,
+            "becke-becke-rad": -1.165655480575423,
+            "becke-treutler": -1.2305755182551545,
+            "stratmann": -1.360578557989901,
+            "voronoi": -1.3902546938489422,
+            "hirshfeld-spherical": -1.2908272084878873
+          }
+        },
+        "b10.0_C0.0100": {
+          "b": 10.0,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.7650738598378057,
+          "short_lt_3_5_pct": 63.25621952611892,
+          "long_ge_5_0_pct": 3.7390358238255845,
+          "span_becke4_kcal": 0.084310750233199,
+          "span_all6_kcal": 0.09581529936148736,
+          "l1_lt_4_5_pct_all6": 99.55758521307283,
+          "asymp_span_ge_5_0_all6": 7.673306140829755e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.7650738598378057,
+            "becke-becke-rad": -0.6807631096046066,
+            "becke-treutler": -0.7101269731732198,
+            "stratmann": -0.7642996976894442,
+            "voronoi": -0.7765784089660941,
+            "hirshfeld-spherical": -0.7341945815013856
+          }
+        },
+        "b15.7_C0.0100": {
+          "b": 15.7,
+          "C": 0.01,
+          "e_ab_becke_kcal": -0.4034882469577637,
+          "short_lt_3_5_pct": 54.978922003335974,
+          "long_ge_5_0_pct": 5.233303650044736,
+          "span_becke4_kcal": 0.03396322805961127,
+          "span_all6_kcal": 0.03840819643330173,
+          "l1_lt_4_5_pct_all6": 99.25623262935282,
+          "asymp_span_ge_5_0_all6": 5.606917266702538e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.4034882469577637,
+            "becke-becke-rad": -0.3695250188981524,
+            "becke-treutler": -0.38191515714047014,
+            "stratmann": -0.40319778494697683,
+            "voronoi": -0.40793321533145427,
+            "hirshfeld-spherical": -0.391068607189677
+          }
+        },
+        "b15.7_C0.0093": {
+          "b": 15.7,
+          "C": 0.0093,
+          "e_ab_becke_kcal": -0.41128112958824864,
+          "short_lt_3_5_pct": 54.77950844811495,
+          "long_ge_5_0_pct": 5.3297752429215395,
+          "span_becke4_kcal": 0.03439743704698961,
+          "span_all6_kcal": 0.03888317675317038,
+          "l1_lt_4_5_pct_all6": 99.22317502686036,
+          "asymp_span_ge_5_0_all6": 5.996496788983341e-05,
+          "kdiff_vs_pyscf_kcal": null,
+          "schemes_e_ab_kcal": {
+            "becke": -0.41128112958824864,
+            "becke-becke-rad": -0.37688369254125914,
+            "becke-treutler": -0.389442482548079,
+            "stratmann": -0.4109872373469313,
+            "voronoi": -0.41576686929442946,
+            "hirshfeld-spherical": -0.3987079532885976
+          }
+        }
+      },
+      "ratio_b59_to_b157_fixedC": 6.494495452401835,
+      "ratio_b60_to_b157_fixedC": 6.309055631193517,
+      "ratio_b59_to_b157_c93": 6.412513521885666
+    }
+  ]
+}
