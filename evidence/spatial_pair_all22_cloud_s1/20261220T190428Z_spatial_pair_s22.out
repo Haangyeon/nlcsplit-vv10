@@ -1,0 +1,48 @@
+# artifact_kind=wo1_spatial_pair_s22
+# start_utc=2026-12-20T19:04:28Z
+# python=3.13.18 numpy=2.5.5 pyscf=2.12.1
+# threads OMP=4 OPENBLAS=4 MKL=4
+# fast_c_kernel=enabled
+# sha256 nlcsplit/nlc.py = 61088e4b0513ae0b353dc020f96e68f880b639b6c99f970334f35c7337efabb9
+# sha256 nlcsplit/partition.py = 64be5f043d8c4855374a02617e24ca3bc2e7df4706f06f73036c77eea472c14b
+# sha256 nlcsplit/geomlib.py = 14e1cadef5a650e5c84645da160317fdb821dcf6b24e94b075fa4cca517b765f
+# xc=wb97x_v basis=6-31g* level=1 geometry_source=/home/user/nlcsplit/mb_vv10_handoff/geoms/s22_geoms
+
+=== S22_15 (S22_15) natm=30 npts=104808 dmin=2.6819 A e_tot=-921.20201117 Ha ===
+  [PYTHON-XCHECK] vs nlcsplit.nlc max_diff_atom=2.18e-15, max_diff_bin=5.20e-13 kcal/mol
+  becke                E_AB= -8.7459  short(<3.5)=-6.3404 ( 72.5%)  mid(3.5-5)=-2.1390 ( 24.5%)  long(>=5)=-0.2665 (  3.0%)  clos=2.5e-13
+  becke-becke-rad      E_AB= -8.7091  short(<3.5)=-6.3043 ( 72.4%)  mid(3.5-5)=-2.1384 ( 24.6%)  long(>=5)=-0.2664 (  3.1%)  clos=2.5e-13
+  becke-treutler       E_AB= -8.7078  short(<3.5)=-6.3024 ( 72.4%)  mid(3.5-5)=-2.1389 ( 24.6%)  long(>=5)=-0.2665 (  3.1%)  clos=2.5e-13
+  stratmann            E_AB= -8.7453  short(<3.5)=-6.3398 ( 72.5%)  mid(3.5-5)=-2.1390 ( 24.5%)  long(>=5)=-0.2665 (  3.0%)  clos=2.5e-13
+  voronoi              E_AB= -8.7049  short(<3.5)=-6.2986 ( 72.4%)  mid(3.5-5)=-2.1397 ( 24.6%)  long(>=5)=-0.2666 (  3.1%)  clos=2.5e-13
+  hirshfeld-spherical  E_AB= -8.8420  short(<3.5)=-6.4393 ( 72.8%)  mid(3.5-5)=-2.1364 ( 24.2%)  long(>=5)=-0.2663 (  3.0%)  clos=2.5e-13
+  SUMMARY span_family=0.0381 span_all6=0.1370 kcal/mol  band_spans_fam(short/mid/long)=0.0379/0.0006/0.0001
+
+=== S22_06 (S22_06) natm=25 npts=84344 dmin=1.8594 A e_tot=-626.99735648 Ha ===
+  becke                E_AB= -3.0767  short(<3.5)=-2.2916 ( 74.5%)  mid(3.5-5)=-0.5643 ( 18.3%)  long(>=5)=-0.2207 (  7.2%)  clos=1.4e-13
+  becke-becke-rad      E_AB= -2.8051  short(<3.5)=-2.0192 ( 72.0%)  mid(3.5-5)=-0.5637 ( 20.1%)  long(>=5)=-0.2221 (  7.9%)  clos=1.4e-13
+  becke-treutler       E_AB= -2.8919  short(<3.5)=-2.1062 ( 72.8%)  mid(3.5-5)=-0.5641 ( 19.5%)  long(>=5)=-0.2216 (  7.7%)  clos=1.4e-13
+  stratmann            E_AB= -3.0708  short(<3.5)=-2.2857 ( 74.4%)  mid(3.5-5)=-0.5643 ( 18.4%)  long(>=5)=-0.2208 (  7.2%)  clos=1.4e-13
+  voronoi              E_AB= -2.9783  short(<3.5)=-2.1928 ( 73.6%)  mid(3.5-5)=-0.5644 ( 19.0%)  long(>=5)=-0.2210 (  7.4%)  clos=1.4e-13
+  hirshfeld-spherical  E_AB= -3.0062  short(<3.5)=-2.2211 ( 73.9%)  mid(3.5-5)=-0.5640 ( 18.8%)  long(>=5)=-0.2212 (  7.4%)  clos=1.4e-13
+  SUMMARY span_family=0.2716 span_all6=0.2716 kcal/mol  band_spans_fam(short/mid/long)=0.2724/0.0006/0.0014
+
+=== S22_01 (S22_01) natm=8 npts=22616 dmin=2.1493 A e_tot=-113.05360446 Ha ===
+  becke                E_AB= -0.6486  short(<3.5)=-0.5876 ( 90.6%)  mid(3.5-5)=-0.0597 (  9.2%)  long(>=5)=-0.0013 (  0.2%)  clos=3.3e-15
+  becke-becke-rad      E_AB= -0.6202  short(<3.5)=-0.5591 ( 90.1%)  mid(3.5-5)=-0.0599 (  9.7%)  long(>=5)=-0.0013 (  0.2%)  clos=3.3e-15
+  becke-treutler       E_AB= -0.6300  short(<3.5)=-0.5689 ( 90.3%)  mid(3.5-5)=-0.0598 (  9.5%)  long(>=5)=-0.0013 (  0.2%)  clos=3.3e-15
+  stratmann            E_AB= -0.6473  short(<3.5)=-0.5863 ( 90.6%)  mid(3.5-5)=-0.0597 (  9.2%)  long(>=5)=-0.0013 (  0.2%)  clos=3.3e-15
+  voronoi              E_AB= -0.6398  short(<3.5)=-0.5788 ( 90.5%)  mid(3.5-5)=-0.0597 (  9.3%)  long(>=5)=-0.0013 (  0.2%)  clos=3.3e-15
+  hirshfeld-spherical  E_AB= -0.6534  short(<3.5)=-0.5924 ( 90.7%)  mid(3.5-5)=-0.0597 (  9.1%)  long(>=5)=-0.0013 (  0.2%)  clos=3.3e-15
+  SUMMARY span_family=0.0284 span_all6=0.0332 kcal/mol  band_spans_fam(short/mid/long)=0.0286/0.0002/0.0000
+
+=== S22_03 (S22_03) natm=10 npts=35736 dmin=1.6703 A e_tot=-379.41064821 Ha ===
+  becke                E_AB= -2.3578  short(<3.5)=-2.1612 ( 91.7%)  mid(3.5-5)=-0.1891 (  8.0%)  long(>=5)=-0.0075 (  0.3%)  clos=1.7e-14
+  becke-becke-rad      E_AB= -2.1236  short(<3.5)=-1.9251 ( 90.7%)  mid(3.5-5)=-0.1910 (  9.0%)  long(>=5)=-0.0075 (  0.4%)  clos=1.7e-14
+  becke-treutler       E_AB= -2.2044  short(<3.5)=-2.0066 ( 91.0%)  mid(3.5-5)=-0.1903 (  8.6%)  long(>=5)=-0.0075 (  0.3%)  clos=1.7e-14
+  stratmann            E_AB= -2.3458  short(<3.5)=-2.1491 ( 91.6%)  mid(3.5-5)=-0.1892 (  8.1%)  long(>=5)=-0.0075 (  0.3%)  clos=1.7e-14
+  voronoi              E_AB= -2.2473  short(<3.5)=-2.0498 ( 91.2%)  mid(3.5-5)=-0.1899 (  8.5%)  long(>=5)=-0.0075 (  0.3%)  clos=1.7e-14
+  hirshfeld-spherical  E_AB= -2.3024  short(<3.5)=-2.1053 ( 91.4%)  mid(3.5-5)=-0.1896 (  8.2%)  long(>=5)=-0.0075 (  0.3%)  clos=1.7e-14
+  SUMMARY span_family=0.2342 span_all6=0.2342 kcal/mol  band_spans_fam(short/mid/long)=0.2361/0.0019/0.0000
+
+# exit=0 at 2026-12-20T20:22:16Z

@@ -1,0 +1,63 @@
+# artifact_kind=wo1_spatial_pair_s22
+# start_utc=2026-12-20T19:04:25Z
+# python=3.13.18 numpy=2.5.5 pyscf=2.12.1
+# threads OMP=4 OPENBLAS=4 MKL=4
+# fast_c_kernel=enabled
+# sha256 nlcsplit/nlc.py = 61088e4b0513ae0b353dc020f96e68f880b639b6c99f970334f35c7337efabb9
+# sha256 nlcsplit/partition.py = 64be5f043d8c4855374a02617e24ca3bc2e7df4706f06f73036c77eea472c14b
+# sha256 nlcsplit/geomlib.py = 14e1cadef5a650e5c84645da160317fdb821dcf6b24e94b075fa4cca517b765f
+# xc=wb97x_v basis=6-31g* level=1 geometry_source=/home/user/nlcsplit/mb_vv10_handoff/geoms/s22_geoms
+
+  -> starting SCF for S22_07 (S22_07, natm=30) ...
+=== S22_07 (S22_07) natm=30 npts=106200 dmin=1.8189 A e_tot=-921.21032539 Ha ===
+  [PYTHON-XCHECK] vs nlcsplit.nlc max_diff_atom=2.18e-15, max_diff_bin=1.01e-13 kcal/mol
+  becke                E_AB= -3.3574  short(<3.5)=-2.4373 ( 72.6%)  mid(3.5-5)=-0.6287 ( 18.7%)  long(>=5)=-0.2914 (  8.7%)  clos=2.7e-13
+  becke-becke-rad      E_AB= -3.0910  short(<3.5)=-2.1722 ( 70.3%)  mid(3.5-5)=-0.6262 ( 20.3%)  long(>=5)=-0.2926 (  9.5%)  clos=2.7e-13
+  becke-treutler       E_AB= -3.1710  short(<3.5)=-2.2515 ( 71.0%)  mid(3.5-5)=-0.6272 ( 19.8%)  long(>=5)=-0.2922 (  9.2%)  clos=2.7e-13
+  stratmann            E_AB= -3.3530  short(<3.5)=-2.4328 ( 72.6%)  mid(3.5-5)=-0.6287 ( 18.8%)  long(>=5)=-0.2914 (  8.7%)  clos=2.7e-13
+  voronoi              E_AB= -3.2459  short(<3.5)=-2.3258 ( 71.7%)  mid(3.5-5)=-0.6283 ( 19.4%)  long(>=5)=-0.2918 (  9.0%)  clos=2.7e-13
+  hirshfeld-spherical  E_AB= -3.2962  short(<3.5)=-2.3766 ( 72.1%)  mid(3.5-5)=-0.6280 ( 19.1%)  long(>=5)=-0.2916 (  8.8%)  clos=2.7e-13
+  SUMMARY span_family=0.2665 span_all6=0.2665 kcal/mol  band_spans_fam(short/mid/long)=0.2651/0.0025/0.0011
+
+  -> starting SCF for S22_05 (S22_05, natm=24) ...
+=== S22_05 (S22_05) natm=24 npts=87304 dmin=1.7746 A e_tot=-829.41074207 Ha ===
+  becke                E_AB= -2.7894  short(<3.5)=-2.1367 ( 76.6%)  mid(3.5-5)=-0.4602 ( 16.5%)  long(>=5)=-0.1926 (  6.9%)  clos=1.8e-13
+  becke-becke-rad      E_AB= -2.5742  short(<3.5)=-1.9202 ( 74.6%)  mid(3.5-5)=-0.4618 ( 17.9%)  long(>=5)=-0.1923 (  7.5%)  clos=1.8e-13
+  becke-treutler       E_AB= -2.6424  short(<3.5)=-1.9888 ( 75.3%)  mid(3.5-5)=-0.4610 ( 17.4%)  long(>=5)=-0.1925 (  7.3%)  clos=1.8e-13
+  stratmann            E_AB= -2.7801  short(<3.5)=-2.1273 ( 76.5%)  mid(3.5-5)=-0.4602 ( 16.6%)  long(>=5)=-0.1926 (  6.9%)  clos=1.8e-13
+  voronoi              E_AB= -2.6802  short(<3.5)=-2.0270 ( 75.6%)  mid(3.5-5)=-0.4604 ( 17.2%)  long(>=5)=-0.1928 (  7.2%)  clos=1.8e-13
+  hirshfeld-spherical  E_AB= -2.7466  short(<3.5)=-2.0936 ( 76.2%)  mid(3.5-5)=-0.4608 ( 16.8%)  long(>=5)=-0.1922 (  7.0%)  clos=1.8e-13
+  SUMMARY span_family=0.2152 span_all6=0.2152 kcal/mol  band_spans_fam(short/mid/long)=0.2165/0.0016/0.0003
+
+  -> starting SCF for S22_02 (S22_02, natm=6) ...
+=== S22_02 (S22_02) natm=6 npts=18336 dmin=1.9516 A e_tot=-152.76631403 Ha ===
+  becke                E_AB= -0.6010  short(<3.5)=-0.5743 ( 95.6%)  mid(3.5-5)=-0.0266 (  4.4%)  long(>=5)=-0.0001 (  0.0%)  clos=2.7e-15
+  becke-becke-rad      E_AB= -0.5577  short(<3.5)=-0.5309 ( 95.2%)  mid(3.5-5)=-0.0266 (  4.8%)  long(>=5)=-0.0001 (  0.0%)  clos=2.7e-15
+  becke-treutler       E_AB= -0.5747  short(<3.5)=-0.5479 ( 95.3%)  mid(3.5-5)=-0.0266 (  4.6%)  long(>=5)=-0.0001 (  0.0%)  clos=2.7e-15
+  stratmann            E_AB= -0.5989  short(<3.5)=-0.5721 ( 95.5%)  mid(3.5-5)=-0.0266 (  4.4%)  long(>=5)=-0.0001 (  0.0%)  clos=2.7e-15
+  voronoi              E_AB= -0.5836  short(<3.5)=-0.5568 ( 95.4%)  mid(3.5-5)=-0.0266 (  4.6%)  long(>=5)=-0.0001 (  0.0%)  clos=2.7e-15
+  hirshfeld-spherical  E_AB= -0.5982  short(<3.5)=-0.5714 ( 95.5%)  mid(3.5-5)=-0.0266 (  4.4%)  long(>=5)=-0.0001 (  0.0%)  clos=2.7e-15
+  SUMMARY span_family=0.0433 span_all6=0.0433 kcal/mol  band_spans_fam(short/mid/long)=0.0433/0.0000/0.0000
+
+  -> starting SCF for S22_16 (S22_16, natm=10) ...
+=== S22_16 (S22_16) natm=10 npts=31272 dmin=2.8318 A e_tot=-155.85310091 Ha ===
+  becke                E_AB= -0.5765  short(<3.5)=-0.4148 ( 72.0%)  mid(3.5-5)=-0.1354 ( 23.5%)  long(>=5)=-0.0263 (  4.6%)  clos=8.2e-15
+  becke-becke-rad      E_AB= -0.5275  short(<3.5)=-0.3640 ( 69.0%)  mid(3.5-5)=-0.1372 ( 26.0%)  long(>=5)=-0.0263 (  5.0%)  clos=8.2e-15
+  becke-treutler       E_AB= -0.5454  short(<3.5)=-0.3827 ( 70.2%)  mid(3.5-5)=-0.1364 ( 25.0%)  long(>=5)=-0.0263 (  4.8%)  clos=8.2e-15
+  stratmann            E_AB= -0.5757  short(<3.5)=-0.4140 ( 71.9%)  mid(3.5-5)=-0.1354 ( 23.5%)  long(>=5)=-0.0263 (  4.6%)  clos=8.2e-15
+  voronoi              E_AB= -0.5800  short(<3.5)=-0.4186 ( 72.2%)  mid(3.5-5)=-0.1351 ( 23.3%)  long(>=5)=-0.0263 (  4.5%)  clos=8.2e-15
+  hirshfeld-spherical  E_AB= -0.5657  short(<3.5)=-0.4034 ( 71.3%)  mid(3.5-5)=-0.1359 ( 24.0%)  long(>=5)=-0.0263 (  4.7%)  clos=8.2e-15
+  SUMMARY span_family=0.0490 span_all6=0.0524 kcal/mol  band_spans_fam(short/mid/long)=0.0509/0.0018/0.0000
+
+  -> starting SCF for S22_19 (S22_19, natm=15) ...
+=== S22_19 (S22_19) natm=15 npts=50104 dmin=2.6725 A e_tot=-325.57128356 Ha ===
+  becke                E_AB= -1.7467  short(<3.5)=-1.3653 ( 78.2%)  mid(3.5-5)=-0.3383 ( 19.4%)  long(>=5)=-0.0432 (  2.5%)  clos=3.5e-14
+  becke-becke-rad      E_AB= -1.4437  short(<3.5)=-1.0683 ( 74.0%)  mid(3.5-5)=-0.3323 ( 23.0%)  long(>=5)=-0.0431 (  3.0%)  clos=3.5e-14
+  becke-treutler       E_AB= -1.5509  short(<3.5)=-1.1725 ( 75.6%)  mid(3.5-5)=-0.3352 ( 21.6%)  long(>=5)=-0.0432 (  2.8%)  clos=3.5e-14
+  stratmann            E_AB= -1.7454  short(<3.5)=-1.3640 ( 78.1%)  mid(3.5-5)=-0.3383 ( 19.4%)  long(>=5)=-0.0432 (  2.5%)  clos=3.5e-14
+  voronoi              E_AB= -1.8023  short(<3.5)=-1.4200 ( 78.8%)  mid(3.5-5)=-0.3391 ( 18.8%)  long(>=5)=-0.0432 (  2.4%)  clos=3.5e-14
+  hirshfeld-spherical  E_AB= -1.6420  short(<3.5)=-1.2628 ( 76.9%)  mid(3.5-5)=-0.3360 ( 20.5%)  long(>=5)=-0.0432 (  2.6%)  clos=3.5e-14
+  SUMMARY span_family=0.3030 span_all6=0.3586 kcal/mol  band_spans_fam(short/mid/long)=0.2970/0.0060/0.0001
+
+# exit=0 at 2026-12-20T20:28:14Z
+Wrote 20261220T190425Z_spatial_pair_s22.out, 20261220T190425Z_spatial_pair_s22.out.rc, spatial_pair_s22.json, MANIFEST.sha256 (5 entries)

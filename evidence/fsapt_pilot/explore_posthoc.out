@@ -1,0 +1,50 @@
+
+S22_02  map                             HH      HO      OO   TVD vs F-SAPT
+        F-SAPT                         1.6    28.1    70.3   0.000
+        D4                             5.3    33.4    61.4   0.137
+        VV10:becke                    22.8    59.4    17.7   0.525
+        VV10:becke-becke-rad           8.7    53.1    38.2   0.321
+        VV10:becke-treutler           14.7    58.2    27.1   0.432
+        VV10:stratmann                22.7    59.4    17.8   0.525
+        VV10:voronoi                  22.0    60.1    17.9   0.524
+        VV10:hirshfeld-spherical      13.5    55.3    31.2   0.391
+
+S22_08  map                             CC      CH      HH   TVD vs F-SAPT
+        F-SAPT                        32.0    49.1    18.8   0.000
+        D4                            25.5    49.7    24.9   0.152
+        VV10:becke                     4.1    32.2    63.7   0.453
+        VV10:becke-becke-rad          26.2    49.2    24.6   0.152
+        VV10:becke-treutler           12.0    44.5    43.5   0.275
+        VV10:stratmann                 4.0    31.9    64.1   0.456
+        VV10:voronoi                   3.2    29.1    67.7   0.493
+        VV10:hirshfeld-spherical      17.2    48.3    34.4   0.220
+
+S22_17  map                             CH      CO      HH      HO   TVD vs F-SAPT
+        F-SAPT                        18.9    74.0     1.4     5.7   0.000
+        D4                            33.7    56.5     3.7     6.1   0.175
+        VV10:becke                    60.5    20.1    14.2     5.2   0.545
+        VV10:becke-becke-rad          46.1    45.8     3.8     4.2   0.297
+        VV10:becke-treutler           55.3    32.2     7.7     4.9   0.427
+        VV10:stratmann                60.5    20.1    14.3     5.2   0.545
+        VV10:voronoi                  61.7    19.0    14.4     5.0   0.558
+        VV10:hirshfeld-spherical      50.9    35.8     7.7     5.6   0.384
+
+S22_11  map                             CC      CH      HH   TVD vs F-SAPT
+        F-SAPT                        81.4    17.6     1.0   0.000
+        D4                            74.3    23.5     2.2   0.111
+        VV10:becke                    52.5    39.4     8.1   0.289
+        VV10:becke-becke-rad          76.6    21.6     1.7   0.107
+        VV10:becke-treutler           66.7    29.6     3.7   0.155
+        VV10:stratmann                52.3    39.5     8.2   0.291
+        VV10:voronoi                  51.7    39.8     8.5   0.297
+        VV10:hirshfeld-spherical      66.0    30.2     3.8   0.159
+
+S22_20  map                             CC      CH      HH   TVD vs F-SAPT
+        F-SAPT                        69.6    28.7     1.7   0.000
+        D4                            60.7    35.8     3.5   0.116
+        VV10:becke                    29.8    57.5    12.7   0.398
+        VV10:becke-becke-rad          59.2    37.9     3.0   0.137
+        VV10:becke-treutler           44.4    49.1     6.5   0.253
+        VV10:stratmann                29.8    57.4    12.8   0.398
+        VV10:voronoi                  28.6    58.4    13.0   0.409
+        VV10:hirshfeld-spherical      47.8    46.0     6.1   0.220

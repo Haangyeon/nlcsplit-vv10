@@ -1,0 +1,41 @@
+{
+ "name": "S22_08",
+ "fragments": [
+  [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  [
+   1,
+   6,
+   7,
+   8,
+   9
+  ]
+ ],
+ "symbols": [
+  "C",
+  "C",
+  "H",
+  "H",
+  "H",
+  "H",
+  "H",
+  "H",
+  "H",
+  "H"
+ ],
+ "psi4": "1.11",
+ "components_kcal": {
+  "SAPT ELST ENERGY": -0.14305863359831647,
+  "SAPT EXCH ENERGY": 0.5364561372363342,
+  "SAPT IND ENERGY": -0.02607811501530409,
+  "SAPT DISP ENERGY": -0.5364154301836073,
+  "SAPT DISP20 ENERGY": -0.5720614389027567,
+  "SAPT EXCH-DISP20 ENERGY": 0.03564600871914949,
+  "SAPT0 TOTAL ENERGY": -0.16909604156089353
+ }
+}

@@ -1,0 +1,12 @@
+
+  Memory set to   9.313 GiB by Python driver.
+  Threads set to 4 by Python driver.
+S22_08 psi4 1.11
+  SAPT ELST ENERGY              -0.1431 kcal/mol
+  SAPT EXCH ENERGY               0.5365 kcal/mol
+  SAPT IND ENERGY               -0.0261 kcal/mol
+  SAPT DISP ENERGY              -0.5364 kcal/mol
+  SAPT DISP20 ENERGY            -0.5721 kcal/mol
+  SAPT EXCH-DISP20 ENERGY        0.0356 kcal/mol
+  SAPT0 TOTAL ENERGY            -0.1691 kcal/mol
+files ['Disp.dat', 'Elst.dat', 'Exch.dat', 'IndAB.dat', 'IndBA.dat', 'QA.dat', 'QB.dat', 'ZA.dat', 'ZB.dat', 'geom.psi4mol', 'geom.xyz', 'psi4.log', 'run.out', 'summary.json']

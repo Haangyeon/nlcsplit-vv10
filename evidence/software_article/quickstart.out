@@ -1,0 +1,4 @@
+# installed nlcsplit 0.2.0 pyscf 2.12.1
+inter[(0,1)] = -0.5237 kcal/mol
+intra        = -3.5457 -3.7437
+E_nl         = -7.8130   E_loc = 60.8303   E_total = 53.0172

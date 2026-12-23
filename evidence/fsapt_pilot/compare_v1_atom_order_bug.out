@@ -1,0 +1,18 @@
+TVD against F-SAPT dispersion shares (0 = identical); Pearson r in brackets
+system   VV10(becke)    D4             R^-6           | totals kcal/mol: F-SAPT, VV10(becke), D4
+S22_02   0.736 (-0.229)  0.705 (0.094)  0.868 (-0.309)  |  -1.273  -0.601  -0.544
+S22_08   0.598 (0.028)  0.593 (0.112)  0.631 (-0.029)  |  -0.536  -0.475  -0.637
+S22_17   0.545 (0.277)  0.175 (0.969)  0.640 (0.045)  |  -2.046  -1.360  -1.574
+S22_11   0.798 (0.118)  0.877 (-0.070)  0.757 (0.287)  |  -8.113  -4.033  -5.639
+S22_20   0.897 (-0.078)  0.912 (-0.090)  0.907 (-0.069)  |  -4.284  -2.370  -2.944
+
+TVD(D4) - TVD(VV10) by partition (positive = VV10 closer to F-SAPT)
+system            becke becke-becke-ra becke-treutler      stratmann        voronoi hirshfeld-sphe
+S22_02           -0.032         -0.043         -0.035         -0.031         -0.034         -0.020
+S22_08           -0.005         -0.009          0.019         -0.006         -0.017          0.028
+S22_17           -0.370         -0.122         -0.252         -0.370         -0.383         -0.209
+S22_11            0.079         -0.009          0.030          0.080          0.081          0.034
+S22_20            0.015         -0.011          0.003          0.016          0.013          0.011
+
+mean TVD(D4)-TVD(VV10) = -0.0625; VV10 closer in 2/5; partition sign changes in 3/5
+VERDICT: no demonstrated difference -- PARTITION-DEPENDENT (sign changes for 3 dimers)

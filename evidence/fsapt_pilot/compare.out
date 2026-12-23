@@ -1,0 +1,18 @@
+TVD against F-SAPT dispersion shares (0 = identical); Pearson r in brackets
+system   VV10(becke)    D4             R^-6           | totals kcal/mol: F-SAPT, VV10(becke), D4
+S22_02   0.525 (0.431)  0.137 (0.996)  0.663 (0.129)  |  -1.273  -0.601  -0.544
+S22_08   0.453 (0.093)  0.152 (0.968)  0.497 (-0.016)  |  -0.536  -0.475  -0.637
+S22_17   0.545 (0.277)  0.175 (0.969)  0.640 (0.045)  |  -2.046  -1.360  -1.574
+S22_11   0.289 (0.873)  0.111 (0.971)  0.484 (0.505)  |  -8.113  -4.033  -5.639
+S22_20   0.398 (0.634)  0.116 (0.980)  0.549 (0.453)  |  -4.284  -2.370  -2.944
+
+TVD(D4) - TVD(VV10) by partition (positive = VV10 closer to F-SAPT)
+system            becke becke-becke-ra becke-treutler      stratmann        voronoi hirshfeld-sphe
+S22_02           -0.389         -0.184         -0.296         -0.388         -0.388         -0.255
+S22_08           -0.301         -0.000         -0.123         -0.305         -0.341         -0.068
+S22_17           -0.370         -0.122         -0.252         -0.370         -0.383         -0.209
+S22_11           -0.178          0.003         -0.044         -0.180         -0.186         -0.048
+S22_20           -0.282         -0.021         -0.138         -0.282         -0.294         -0.105
+
+mean TVD(D4)-TVD(VV10) = -0.3040; VV10 closer in 0/5; partition sign changes in 1/5
+VERDICT: D4 is the better proxy

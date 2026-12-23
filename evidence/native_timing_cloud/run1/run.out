@@ -1,0 +1,29 @@
+# pyscf=2.12.1 numpy=2.5.5 avail_threads=4 xc=wb97x_v basis=6-31g* grid_level=1 targets=h2o2,bz_A,at_stack,heptane
+
+## (H2O)2 [S22_02]: natm=6 grid points=18336 kept(rho>1e-12)=18295 pairs=3.347e+08 scf_wall=49.6s E_tot=-152.7663140280
+  T= 1 native nr_nlc_vxc min=   1.018s | fused 1-scheme min=   3.955s | fused 6-scheme min=   5.689s | native/fused6=  0.18x native/fused1=  0.26x
+  T= 2 native nr_nlc_vxc min=   0.619s | fused 1-scheme min=   2.099s | fused 6-scheme min=   3.572s | native/fused6=  0.17x native/fused1=  0.29x
+  T= 4 native nr_nlc_vxc min=   0.392s | fused 1-scheme min=   1.153s | fused 6-scheme min=   1.950s | native/fused6=  0.20x native/fused1=  0.34x
+  E_NLC native=0.0843565663 fused=0.0843565753 Ha  diff=-5.693e-06 kcal/mol
+JSON {"label": "(H2O)2 [S22_02]", "natm": 6, "n_grid": 18336, "n_kept": 18295, "native": {"1": [1.0179128249999962, 1.0283577929999979, 1.0434993789999965], "2": [0.67293809600001, 0.6192310830000025, 0.6242307579999959], "4": [0.4726321990000031, 0.39173205299999836, 0.42053493500000627]}, "fused1": {"1": [4.030743142999995, 3.955032229000011, 4.080083708000004], "2": [2.1136922860000027, 2.1290961059999916, 2.0991425570000075], "4": [1.2280599469999913, 1.1530408220000083, 1.266141336000004]}, "fused6": {"1": [5.746806069999991, 5.689238859, 5.696961037999998], "2": [3.9676598909999967, 3.7289545520000047, 3.572430234999999], "4": [2.4864440439999953, 2.0176585149999937, 1.950297212999999]}, "e_nlc_native_ha": 0.08435656625260761, "e_nlc_fused_ha": 0.08435657532465758, "e_diff_kcal": -5.6927973062563606e-06}
+
+## benzene dimer A [S22_11]: natm=24 grid points=77072 kept(rho>1e-12)=77072 pairs=5.940e+09 scf_wall=714.4s E_tot=-464.3545601780
+  T= 1 native nr_nlc_vxc min=  25.399s | fused 1-scheme min=  73.676s | fused 6-scheme min= 102.286s | native/fused6=  0.25x native/fused1=  0.34x
+  T= 2 native nr_nlc_vxc min=  16.624s | fused 1-scheme min=  41.667s | fused 6-scheme min=  65.240s | native/fused6=  0.25x native/fused1=  0.40x
+  T= 4 native nr_nlc_vxc min=   6.843s | fused 1-scheme min=  22.149s | fused 6-scheme min=  37.669s | native/fused6=  0.18x native/fused1=  0.31x
+  E_NLC native=0.3156564126 fused=0.3156564542 Ha  diff=-2.613e-05 kcal/mol
+JSON {"label": "benzene dimer A [S22_11]", "natm": 24, "n_grid": 77072, "n_kept": 77072, "native": {"1": [25.39918469099996], "2": [16.624134544999833], "4": [6.843044703000032]}, "fused1": {"1": [73.67582709499993], "2": [41.666521311], "4": [22.149279261999936]}, "fused6": {"1": [102.28635965000001], "2": [65.2400095129999], "4": [37.66900031499995]}, "e_nlc_native_ha": 0.3156564125975226, "e_nlc_fused_ha": 0.3156564542313608, "e_diff_kcal": -2.6125627915958908e-05}
+
+## adenine...thymine (stack): natm=30 grid points=104808 kept(rho>1e-12)=104682 pairs=1.096e+10 scf_wall=1749.0s E_tot=-921.2020111711
+  T= 1 native nr_nlc_vxc min=  50.484s | fused 1-scheme min= 137.384s | fused 6-scheme min= 193.904s | native/fused6=  0.26x native/fused1=  0.37x
+  T= 2 native nr_nlc_vxc min=  26.268s | fused 1-scheme min=  72.675s | fused 6-scheme min= 115.223s | native/fused6=  0.23x native/fused1=  0.36x
+  T= 4 native nr_nlc_vxc min=  14.856s | fused 1-scheme min=  36.116s | fused 6-scheme min=  62.931s | native/fused6=  0.24x native/fused1=  0.41x
+  E_NLC native=0.5063969771 fused=0.5063970042 Ha  diff=-1.699e-05 kcal/mol
+JSON {"label": "adenine...thymine (stack)", "natm": 30, "n_grid": 104808, "n_kept": 104682, "native": {"1": [50.483749782999894], "2": [26.26781105300006], "4": [14.855532742999912]}, "fused1": {"1": [137.384446518], "2": [72.67487413700019], "4": [36.11568491900016]}, "fused6": {"1": [193.90354591999994], "2": [115.22331575500039], "4": [62.93101472999979]}, "e_nlc_native_ha": 0.5063969771369032, "e_nlc_fused_ha": 0.5063970042078199, "e_diff_kcal": -1.698725664857829e-05}
+
+## n-heptane dimer (AD7): natm=46 grid points=127536 kept(rho>1e-12)=127536 pairs=1.627e+10 scf_wall=1961.1s E_tot=-552.6386974865
+  T= 1 native nr_nlc_vxc min=  65.786s | fused 1-scheme min= 197.795s | fused 6-scheme min= 279.485s | native/fused6=  0.24x native/fused1=  0.33x
+  T= 2 native nr_nlc_vxc min=  34.130s | fused 1-scheme min=  98.869s | fused 6-scheme min= 179.117s | native/fused6=  0.19x native/fused1=  0.35x
+  T= 4 native nr_nlc_vxc min=  20.265s | fused 1-scheme min=  55.105s | fused 6-scheme min=  95.381s | native/fused6=  0.21x native/fused1=  0.37x
+  E_NLC native=0.4319832561 fused=0.4319833122 Ha  diff=-3.515e-05 kcal/mol
+JSON {"label": "n-heptane dimer (AD7)", "natm": 46, "n_grid": 127536, "n_kept": 127536, "native": {"1": [65.78576833100033], "2": [34.12996561900036], "4": [20.26533358600045]}, "fused1": {"1": [197.79458418600007], "2": [98.86887166999986], "4": [55.10493271900032]}, "fused6": {"1": [279.4852920229996], "2": [179.11666567700013], "4": [95.3807943339998]}, "e_nlc_native_ha": 0.4319832561384086, "e_nlc_fused_ha": 0.43198331216029895, "e_diff_kcal": -3.515426694533829e-05}

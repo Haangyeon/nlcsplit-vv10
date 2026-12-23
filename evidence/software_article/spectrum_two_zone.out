@@ -1,0 +1,13 @@
+# installed nlcsplit 0.2.0 pyscf 2.12.1
+E_AB = -0.5237 kcal/mol
+  O0-H4 -0.2602
+  O0-O3 -0.1028
+  H1-H4 -0.0418
+becke                E_AB = -0.5236
+becke-becke-rad      E_AB = -0.4837
+becke-treutler       E_AB = -0.4986
+stratmann            E_AB = -0.5214
+voronoi              E_AB = -0.5072
+hirshfeld-spherical  E_AB = -0.5188
+R < 4.5 A  span = 0.0399 kcal/mol
+R >= 4.5 A span = 0.0000 kcal/mol

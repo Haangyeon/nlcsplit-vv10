@@ -1,0 +1,697 @@
+
+Scratch directory: /tmp/claude-0/s/924029338706/scratchpad/fsapt/
+   => Libint2 <=
+
+    Primary   basis highest AM E, G, H:  7, 6, 4
+    Auxiliary basis highest AM E, G, H:  7, 7, 6
+    Onebody   basis highest AM E, G, H:  -, -, -
+    Solid Harmonics ordering:            Gaussian
+
+*** tstart() called on vm
+*** at Wed Dec 23 08:20:17 2026
+
+   => Loading Basis Set <=
+
+    Name: JUN-CC-PVDZ
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1, 4     entry O          line   232 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2-3, 5-6 entry H          line    36 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz.gbs 
+
+
+         ---------------------------------------------------------
+                                   SCF
+               by Justin Turney, Rob Parrish, Andy Simmonett
+                          and Daniel G. A. Smith
+                              RHF Reference
+                        4 Threads,   9536 MiB Core
+         ---------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: Cs
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         O           -1.655420490757    -0.123300375328     0.000000000000    15.994914619570
+         H           -0.704090206305     0.031931671808     0.000000000000     1.007825032230
+         H           -2.038672585173     0.753722882096     0.000000000000     1.007825032230
+         O            1.246212352287     0.102688692339     0.000000000000    15.994914619570
+         H            1.575985464974    -0.382521435457    -0.758561239279     1.007825032230
+         H            1.575985464974    -0.382521435457     0.758561239279     1.007825032230
+
+  Running in c1 symmetry.
+
+  Rotational constants: A =      7.15051  B =      0.21175  C =      0.21165 [cm^-1]
+  Rotational constants: A = 214366.84737  B =   6348.12966  C =   6345.11122 [MHz]
+  Nuclear repulsion =   36.662837188370055
+
+  Charge       = 0
+  Multiplicity = 1
+  Electrons    = 20
+  Nalpha       = 10
+  Nbeta        = 10
+
+  ==> Algorithm <==
+
+  SCF Algorithm Type is DF.
+  DIIS enabled.
+  MOM disabled.
+  Fractional occupation disabled.
+  Guess Type is SAD.
+  Energy threshold   = 1.00e-08
+  Density threshold  = 1.00e-08
+  Integral threshold = 1.00e-12
+
+  ==> Primary Basis <==
+
+  Basis Set: JUN-CC-PVDZ
+    Blend: JUN-CC-PVDZ
+    Number of shells: 28
+    Number of basis functions: 56
+    Number of Cartesian functions: 58
+    Spherical Harmonics?: true
+    Max angular momentum: 2
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: JKFIT
+    Keyword: DF_BASIS_SCF
+    atoms 1, 4     entry O          line   258 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2-3, 5-6 entry H          line    70 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+
+  ==> Integral Setup <==
+
+  DFHelper Memory: AOs need 0.007 GiB; user supplied 6.985 GiB. 
+  SCF_SUBTYPE=INCORE selected. In-core MEM_DF algorithm will be used.
+  Using in-core AOs.
+
+  ==> MemDFJK: Density-Fitted J/K Matrices <==
+
+    J tasked:                   Yes
+    K tasked:                   Yes
+    wK tasked:                   No
+    OpenMP threads:               4
+    Memory [MiB]:              7152
+    Algorithm:                 Core
+    Schwarz Cutoff:           1E-12
+    Mask sparsity (%):       0.0000
+    Fitting Condition:        1E-10
+
+   => Auxiliary Basis Set <=
+
+  Basis Set: (JUN-CC-PVDZ AUX)
+    Blend: JUN-CC-PVDZ-JKFIT
+    Number of shells: 90
+    Number of basis functions: 250
+    Number of Cartesian functions: 282
+    Spherical Harmonics?: true
+    Max angular momentum: 3
+
+  Minimum eigenvalue in the overlap matrix is 6.7798205094E-03.
+  Reciprocal condition number of the overlap matrix is 1.2988839140E-03.
+    Using symmetric orthogonalization.
+
+  ==> Pre-Iterations <==
+
+  SCF Guess: Superposition of Atomic Densities via on-the-fly atomic UHF (no occupation information).
+
+   -------------------------
+    Irrep   Nso     Nmo    
+   -------------------------
+     A         56      56 
+   -------------------------
+    Total      56      56
+   -------------------------
+
+  ==> Iterations <==
+
+                           Total Energy        Delta E     RMS |[F,P]|
+
+   @DF-RHF iter SAD:  -151.09310385655562   -1.51093e+02   0.00000e+00 
+   @DF-RHF iter   1:  -151.93926606175972   -8.46162e-01   1.05004e-02 DIIS/ADIIS
+   @DF-RHF iter   2:  -152.03648301776428   -9.72170e-02   6.37142e-03 DIIS/ADIIS
+   @DF-RHF iter   3:  -152.08051391549182   -4.40309e-02   6.45055e-04 DIIS/ADIIS
+   @DF-RHF iter   4:  -152.08137713578998   -8.63220e-04   1.16746e-04 DIIS/ADIIS
+   @DF-RHF iter   5:  -152.08141410605208   -3.69703e-05   3.06897e-05 DIIS
+   @DF-RHF iter   6:  -152.08141697374651   -2.86769e-06   1.42047e-05 DIIS
+   @DF-RHF iter   7:  -152.08141739359766   -4.19851e-07   3.05306e-06 DIIS
+   @DF-RHF iter   8:  -152.08141743172030   -3.81226e-08   3.63282e-07 DIIS
+   @DF-RHF iter   9:  -152.08141743226099   -5.40695e-10   7.01227e-08 DIIS
+   @DF-RHF iter  10:  -152.08141743228100   -2.00089e-11   1.74090e-08 DIIS
+   @DF-RHF iter  11:  -152.08141743228219   -1.19371e-12   2.76109e-09 DIIS
+  Energy and wave function converged.
+
+
+  ==> Post-Iterations <==
+
+    Orbital Energies [Eh]
+    ---------------------
+
+    Doubly Occupied:                                                      
+
+       1A    -20.603072     2A    -20.545973     3A     -1.383875  
+       4A     -1.326428     5A     -0.744433     6A     -0.696440  
+       7A     -0.615347     8A     -0.560467     9A     -0.530147  
+      10A     -0.480576  
+
+    Virtual:                                                              
+
+      11A      0.113581    12A      0.155789    13A      0.165407  
+      14A      0.183489    15A      0.205833    16A      0.240287  
+      17A      0.241145    18A      0.301123    19A      0.303773  
+      20A      0.365976    21A      0.409056    22A      0.447116  
+      23A      0.915134    24A      0.966320    25A      1.020877  
+      26A      1.057960    27A      1.209584    28A      1.249694  
+      29A      1.288333    30A      1.364093    31A      1.391455  
+      32A      1.396747    33A      1.445048    34A      1.477761  
+      35A      1.506342    36A      1.578446    37A      1.702296  
+      38A      1.717813    39A      1.867806    40A      1.916213  
+      41A      1.990184    42A      2.100323    43A      2.450740  
+      44A      2.472218    45A      2.517666    46A      2.722115  
+      47A      3.237332    48A      3.280533    49A      3.301573  
+      50A      3.346789    51A      3.474364    52A      3.530469  
+      53A      3.849394    54A      3.943138    55A      4.116243  
+      56A      4.198708  
+
+    Final Occupation by Irrep:
+              A 
+    DOCC [    10 ]
+    NA   [    10 ]
+    NB   [    10 ]
+
+  @DF-RHF Final Energy:  -152.08141743228219
+
+   => Energetics <=
+
+    Nuclear Repulsion Energy =             36.6628371883700552
+    One-Electron Energy =                -282.5149918140980390
+    Two-Electron Energy =                  93.7707371934457967
+    Total Energy =                       -152.0814174322821941
+
+Computation Completed
+
+
+Properties will be evaluated at   0.000000,   0.000000,   0.000000 [a0]
+
+Properties computed using the SCF density matrix
+
+
+ Multipole Moments:
+
+ ------------------------------------------------------------------------------------
+     Multipole            Electronic (a.u.)      Nuclear  (a.u.)        Total (a.u.)
+ ------------------------------------------------------------------------------------
+
+ L = 1.  Multiply by 2.5417464519 to convert [e a0] to [Debye]
+ Dipole X            :          6.4883076           -5.4130392            1.0752684
+ Dipole Y            :          0.3198714           -0.2726531            0.0472184
+ Dipole Z            :         -0.0000000            0.0000000           -0.0000000
+ Magnitude           :                                                    1.0763047
+
+ ------------------------------------------------------------------------------------
+
+*** tstop() called on vm at Wed Dec 23 08:20:18 2026
+Module time:
+	user time   =       1.79 seconds =       0.03 minutes
+	system time =       0.14 seconds =       0.00 minutes
+	total time  =          1 seconds =       0.02 minutes
+Total time:
+	user time   =       1.79 seconds =       0.03 minutes
+	system time =       0.14 seconds =       0.00 minutes
+	total time  =          1 seconds =       0.02 minutes
+  Constructing Basis Sets for FISAPT...
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: JKFIT
+    Keyword: DF_BASIS_SCF
+    atoms 1, 4     entry O          line   258 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2-3, 5-6 entry H          line    70 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: RIFIT
+    Keyword: DF_BASIS_SAPT
+    atoms 1, 4     entry O          line   188 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+    atoms 2-3, 5-6 entry H          line    30 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+
+   => Loading Basis Set <=
+
+    Name: CC-PVTZ-MINAO
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1, 4     entry O          line   179 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/cc-pvtz-minao.gbs 
+    atoms 2-3, 5-6 entry H          line    20 file /tmp/claude-0/s/924029338706/scratchpad/mm/env/share/psi4/basis/cc-pvtz-minao.gbs 
+
+	 --------------------------------------------
+	                    FISAPT0                  
+	                  Rob Parrish                
+	 --------------------------------------------
+
+    Do F-SAPT =         Yes
+    Do Plot   =          No
+    Memory    =       8.382 [GiB]
+
+  ==> Localization (IBO) <==
+
+  ==> IBO Localizer 2 <==
+
+    MinAO Basis = CC-PVTZ-MINAO
+    Use Ghosts  =       FALSE
+    Use Stars   =       FALSE
+    Condition   =   1.000E-07
+    Power       =           4
+    Convergence =   1.000E-12
+    Maxiter     =         200
+
+    @IBO Iter:                   Metric       Gradient
+    @IBO    1:   1.5019262909047708E+00   1.724101E+00
+    @IBO    2:   1.5925804703061617E+00   1.256586E+00
+    @IBO    3:   1.6171635003010536E+00   1.629486E-01
+    @IBO    4:   1.6175420671322340E+00   1.961089E-03
+    @IBO    5:   1.6175421336756732E+00   4.987221E-06
+    @IBO    6:   1.6175421336765758E+00   1.954019E-08
+    @IBO    7:   1.6175421336765758E+00   9.248222E-11
+    @IBO    8:   1.6175421336765761E+00   2.698001E-13
+
+    IBO Localizer 2 converged.
+
+  ==> Partitioning <==
+
+ Fragment lookup table:
+
+ # FRAG #
+ Irrep: 1
+      1:    1.000000000000000
+      2:    1.000000000000000
+      3:    1.000000000000000
+      4:    2.000000000000000
+      5:    2.000000000000000
+      6:    2.000000000000000
+
+   => Atomic Partitioning <= 
+
+    Monomer A:   3 atoms
+    Monomer B:   3 atoms
+    Monomer C:   0 atoms
+
+   => Link Bond Identification <=
+
+    Link Bond Selection = AUTOMATIC
+
+    Charge Completeness = 0.800
+
+    Total Link Bonds = 0
+
+   => Link Bond Assignment <=
+
+    Link Bond Assignment      = C
+
+   => Partition Summary <=
+
+    Monomer A:  0 charge,  10 protons,  10 electrons,   5 docc
+    Monomer B:  0 charge,  10 protons,  10 electrons,   5 docc
+    Monomer C:  0 charge,   0 protons,   0 electrons,   0 docc
+
+  ==> Overlap Integrals <==
+
+  ==> Kinetic Integrals <==
+
+  ==> Nuclear Integrals <==
+
+    Nuclear Repulsion Tot:   3.6662837188370055E+01 [Eh]
+
+  ==> Coulomb Integrals <==
+
+  ==> Relaxed SCF Equations <==
+
+  ==> SCF A: <==
+
+    Maxiter =         100
+    E Tol   =   1.000E-08
+    D Tol   =   1.000E-08
+
+    Max DIIS Vectors = 10
+
+    Iter   N:                        E          dE         |D|
+    Iter   1:  -7.6029469406074156E+01  -7.603E+01   3.516E-03 
+    Iter   2:  -7.6037098186969970E+01  -7.629E-03   2.779E-04 DIIS
+    Iter   3:  -7.6037346127967155E+01  -2.479E-04   8.529E-05 DIIS
+    Iter   4:  -7.6037374604043706E+01  -2.848E-05   4.292E-05 DIIS
+    Iter   5:  -7.6037378899106756E+01  -4.295E-06   1.099E-05 DIIS
+    Iter   6:  -7.6037379311241040E+01  -4.121E-07   1.545E-06 DIIS
+    Iter   7:  -7.6037379320197019E+01  -8.956E-09   3.567E-07 DIIS
+    Iter   8:  -7.6037379320693219E+01  -4.962E-10   7.326E-08 DIIS
+    Iter   9:  -7.6037379320716440E+01  -2.322E-11   1.156E-08 DIIS
+    Iter  10:  -7.6037379320717065E+01  -6.253E-13   2.513E-09 DIIS
+
+    FISAPTSCF Converged.
+
+    Final SCF Energy:  -7.6037379320717065E+01 [Eh]
+
+   => Occupied Orbital Energies <=
+
+       1  -20.577348     2   -1.354910     3   -0.717034  
+       4   -0.583890     5   -0.508542  
+
+   => Virtual Orbital Energies <=
+
+       6    0.077058     7    0.131148     8    0.141446  
+       9    0.150454    10    0.191039    11    0.217979  
+      12    0.231385    13    0.274707    14    0.342650  
+      15    0.385551    16    0.396892    17    0.430286  
+      18    0.688314    19    0.823400    20    0.843642  
+      21    0.916089    22    0.950468    23    1.037700  
+      24    1.261430    25    1.359314    26    1.368625  
+      27    1.472178    28    1.523556    29    1.672495  
+      30    1.785360    31    1.817804    32    1.915855  
+      33    1.919362    34    1.991314    35    2.037182  
+      36    2.173435    37    2.336047    38    2.486060  
+      39    2.541670    40    2.587023    41    2.829815  
+      42    3.210314    43    3.270462    44    3.320104  
+      45    3.503839    46    3.910437    47    4.166983  
+      48    4.418755    49    4.493514    50    4.692623  
+      51    4.807062    52    4.971844    53    5.537277  
+      54    6.556217    55    6.988940    56   33.494131  
+
+  ==> SCF B: <==
+
+    Maxiter =         100
+    E Tol   =   1.000E-08
+    D Tol   =   1.000E-08
+
+    Max DIIS Vectors = 10
+
+    Iter   N:                        E          dE         |D|
+    Iter   1:  -7.6009390989363652E+01  -7.601E+01   8.576E-03 
+    Iter   2:  -7.6037673793747103E+01  -2.828E-02   3.869E-04 DIIS
+    Iter   3:  -7.6037952347372936E+01  -2.786E-04   6.820E-05 DIIS
+    Iter   4:  -7.6037962327569005E+01  -9.980E-06   3.919E-05 DIIS
+    Iter   5:  -7.6037964134553420E+01  -1.807E-06   3.347E-06 DIIS
+    Iter   6:  -7.6037964187202164E+01  -5.265E-08   7.034E-07 DIIS
+    Iter   7:  -7.6037964189274305E+01  -2.072E-09   1.689E-07 DIIS
+    Iter   8:  -7.6037964189404235E+01  -1.299E-10   2.762E-08 DIIS
+    Iter   9:  -7.6037964189407859E+01  -3.624E-12   5.999E-09 DIIS
+
+    FISAPTSCF Converged.
+
+    Final SCF Energy:  -7.6037964189407859E+01 [Eh]
+
+   => Occupied Orbital Energies <=
+
+       1  -20.577371     2   -1.355542     3   -0.718341  
+       4   -0.584096     5   -0.508822  
+
+   => Virtual Orbital Energies <=
+
+       6    0.104692     7    0.133848     8    0.161668  
+       9    0.163041    10    0.193248    11    0.207790  
+      12    0.223033    13    0.301069    14    0.319108  
+      15    0.383388    16    0.411747    17    0.462121  
+      18    0.748270    19    0.854155    20    0.878064  
+      21    0.936051    22    1.003369    23    1.044322  
+      24    1.243599    25    1.284134    26    1.400378  
+      27    1.465123    28    1.522490    29    1.686854  
+      30    1.833816    31    1.885003    32    1.894867  
+      33    1.990569    34    1.990884    35    2.144410  
+      36    2.145851    37    2.409502    38    2.473476  
+      39    2.509547    40    2.692517    41    2.877330  
+      42    3.257932    43    3.278193    44    3.317372  
+      45    3.505242    46    3.877590    47    4.134939  
+      48    4.470618    49    4.545171    50    4.738699  
+      51    4.876309    52    5.069522    53    5.476797  
+      54    6.583843    55    7.056007    56   33.538435  
+
+  ==> Frozen Core <==
+
+
+    ------------------
+    Range      A     B
+    ------------------
+    nbf       56    56
+    nmo       56    56
+    nocc       5     5
+    nvir      51    51
+    nfocc      1     1
+    naocc      4     4
+    navir     51    51
+    nfvir      0     0
+    ------------------
+
+  ==> Unification <==
+
+  ==> Nuclear Integrals <==
+
+    Nuclear Repulsion Tot:   3.6662837188370055E+01 [Eh]
+
+  ==> Unification (part 2) <==
+
+  ==> Frozen Core <==
+
+
+    ------------------
+    Range      A     B
+    ------------------
+    nbf       56    56
+    nmo       56    56
+    nocc       5     5
+    nvir      51    51
+    nfocc      1     1
+    naocc      4     4
+    navir     51    51
+    nfvir      0     0
+    ------------------
+
+  ==> dHF <==
+
+
+ Trace of D_AC:   5.000000 
+
+ Trace of D_BC:   5.000000 
+
+ Trace of D_A:   5.000000 
+
+ Trace of D_B:   5.000000 
+
+ Trace of D_C:   0.000000 
+    E ABC(HF) =  -1.5208141743228219E+02 [Eh]
+    E AC(0)   =  -7.6037379320717051E+01 [Eh]
+    E BC(0)   =  -7.6037964189407873E+01 [Eh]
+    E A(0)    =  -7.6037379320717051E+01 [Eh]
+    E B(0)    =  -7.6037964189407873E+01 [Eh]
+    E AC(HF)  =  -7.6029469406074142E+01 [Eh]
+    E BC(HF)  =  -7.6009390989363652E+01 [Eh]
+    E AB(HF)  =  -1.5208141743228205E+02 [Eh]
+    E A(HF)   =  -7.6029469406074142E+01 [Eh]
+    E B(HF)   =  -7.6009390989363652E+01 [Eh]
+    E C       =   0.0000000000000000E+00 [Eh]
+    E HF      =  -6.0739221572703173E-03 [Eh]
+
+  ==> Electrostatics <==
+
+    Elst10,r            =    -0.014077203743 [Eh]
+
+  ==> Exchange <==
+
+    Exch10(S^2) [MCBS]  =     0.011283208294 [Eh]
+    Exch10(S^2)         =     0.011283208294 [Eh]
+    Exch10              =     0.011365510492 [Eh]
+
+  ==> Induction <==
+
+    Ind20,u (A<-B)      =    -0.001264022744 [Eh]
+    Ind20,u (B<-A)      =    -0.002382332221 [Eh]
+    Ind20,u             =    -0.003646354965 [Eh]
+    Exch-Ind20,u (A<-B) =     0.000836411048 [Eh]
+    Exch-Ind20,u (B<-A) =     0.001155821438 [Eh]
+    Exch-Ind20,u        =     0.001992232486 [Eh]
+
+  ==> CPHF Iterations <==
+
+    Maxiter     =         100
+    Convergence =   1.000E-08
+
+    -----------------------------------------
+    Iter   Monomer A    Monomer B    Time [s]
+    -----------------------------------------
+    1      1.266E-01    1.987E-01           0
+    2      3.186E-02    5.882E-02           0
+    3      1.175E-02    1.961E-02           0
+    4      2.809E-03    3.751E-03           0
+    5      6.034E-04    8.420E-04           0
+    6      1.188E-04    2.097E-04           0
+    7      1.784E-05    3.958E-05           0
+    8      3.640E-06    6.499E-06           0
+    9      1.150E-06    1.041E-06           0
+    10     1.370E-07    3.552E-07           0
+    11     1.032E-08    7.340E-08           0
+    12     1.063E-09*   9.315E-09*          0
+    -----------------------------------------
+
+    Ind20,r (A<-B)      =    -0.001457323874 [Eh]
+    Ind20,r (B<-A)      =    -0.003055787571 [Eh]
+    Ind20,r             =    -0.004513111446 [Eh]
+    Exch-Ind20,r (A<-B) =     0.000948847091 [Eh]
+    Exch-Ind20,r (B<-A) =     0.001571953329 [Eh]
+    Exch-Ind20,r        =     0.002520800420 [Eh]
+
+  ==> F-SAPT Localization (IBO) <==
+
+  Local Orbitals for Monomer A:
+
+  ==> IBO Localizer 2 <==
+
+    MinAO Basis = CC-PVTZ-MINAO
+    Use Ghosts  =       FALSE
+    Use Stars   =       FALSE
+    Condition   =   1.000E-07
+    Power       =           4
+    Convergence =   1.000E-12
+    Maxiter     =        1000
+
+    @IBO Iter:                   Metric       Gradient
+    @IBO    1:   1.3454279388054335E+00   2.780352E-01
+    @IBO    2:   1.3619540867766855E+00   7.734434E-03
+    @IBO    3:   1.3620081315981962E+00   8.326822E-05
+    @IBO    4:   1.3620081396546335E+00   1.151702E-09
+    @IBO    5:   1.3620081396546335E+00   5.355812E-14
+
+    IBO Localizer 2 converged.
+
+  Local Orbitals for Monomer B:
+
+  ==> IBO Localizer 2 <==
+
+    MinAO Basis = CC-PVTZ-MINAO
+    Use Ghosts  =       FALSE
+    Use Stars   =       FALSE
+    Condition   =   1.000E-07
+    Power       =           4
+    Convergence =   1.000E-12
+    Maxiter     =        1000
+
+    @IBO Iter:                   Metric       Gradient
+    @IBO    1:   1.3385790308368462E+00   2.578881E-01
+    @IBO    2:   1.3547941034869941E+00   6.874190E-03
+    @IBO    3:   1.3548293854346580E+00   4.669676E-05
+    @IBO    4:   1.3548293875470434E+00   3.053478E-09
+    @IBO    5:   1.3548293875470432E+00   3.493954E-13
+
+    IBO Localizer 2 converged.
+
+  ==> F-SAPT Electrostatics <==
+
+  DFHelper Memory: AOs need 0.007 GiB; user supplied 8.382 GiB. 
+  SCF_SUBTYPE=INCORE selected. In-core MEM_DF algorithm will be used.
+  Using in-core AOs.
+
+  ==> DFHelper <==
+    NBF:                              56
+    NAux:                            250
+    Schwarz Cutoff:                1E-12
+    Mask sparsity (%):                 0
+    DFH Avail. Memory [GiB]:       8.382
+    OpenMP threads:                    4
+    Algorithm:                DIRECT_iaQ
+    AO Core:                        True
+    MO Core:                       False
+    Hold Metric:                   False
+    Metric Power:                 -0.500
+    Fitting Condition:             1E-12
+    Q Shell Max:                       7
+
+
+    Elst10,r            =    -0.014077203743 [Eh]
+
+  ==> F-SAPT Exchange <==
+
+    Exch10(S^2)         =     0.011283208294 [Eh]
+
+    Scaling F-SAPT Exch10(S^2) by   1.007E+00 to match Exch10
+
+  ==> F-SAPT Induction <==
+
+    Ind20,u (A<-B)      =    -0.001264022744 [Eh]
+    Ind20,u (B<-A)      =    -0.002382332221 [Eh]
+    Ind20,u             =    -0.003646354965 [Eh]
+    Exch-Ind20,u (A<-B) =     0.000836411048 [Eh]
+    Exch-Ind20,u (B<-A) =     0.001155821438 [Eh]
+    Exch-Ind20,u        =     0.001992232486 [Eh]
+
+    Scaling for delta HF        =   1.688E+00
+    Scaling for response (A<-B) =   1.189E+00
+    Scaling for response (B<-A) =   1.210E+00
+    Scaling for total (A<-B)    =   2.007E+00
+    Scaling for total (B<-A)    =   2.042E+00
+
+  ==> F-SAPT Dispersion <==
+
+  DFHelper Memory: AOs need 0.005 GiB; user supplied 8.382 GiB. 
+  SCF_SUBTYPE=INCORE selected. In-core MEM_DF algorithm will be used.
+  Using in-core AOs.
+
+  ==> DFHelper <==
+    NBF:                              56
+    NAux:                            186
+    Schwarz Cutoff:                1E-12
+    Mask sparsity (%):                 0
+    DFH Avail. Memory [GiB]:       8.382
+    OpenMP threads:                    4
+    Algorithm:                DIRECT_iaQ
+    AO Core:                        True
+    MO Core:                       False
+    Hold Metric:                   False
+    Metric Power:                 -0.500
+    Fitting Condition:             1E-12
+    Q Shell Max:                       7
+
+
+    1125000000 doubles - 39865 overhead leaves 1124960135 for dispersion
+    Processing a single (r,s) pair requires 5952 doubles
+    51 values of r processed in 1 blocks of 51
+    51 values of s processed in 1 blocks of 51
+
+    Disp20              =    -0.002575857092 [Eh]
+    Exch-Disp20         =     0.000547783350 [Eh]
+
+  ==> F-SAPT Output <==
+
+    F-SAPT Data Filepath = /home/user/nlcsplit/evidence/fsapt_pilot/S22_02
+
+    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/ZA.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/ZB.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/QA.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/QB.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/Elst.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/Exch.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/IndAB.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/IndBA.dat    Writing F-SAPT output file: /home/user/nlcsplit/evidence/fsapt_pilot/S22_02/Disp.dat  ==> Results <==
+
+
+    SAPT Results  
+  --------------------------------------------------------------------------------------------------------
+    Electrostatics                -14.07720374 [mEh]      -8.83357871 [kcal/mol]     -36.95969334 [kJ/mol]
+      Elst10,r                    -14.07720374 [mEh]      -8.83357871 [kcal/mol]     -36.95969334 [kJ/mol]
+
+    Exchange                       11.36551049 [mEh]       7.13196551 [kcal/mol]      29.84014369 [kJ/mol]
+      Exch10                       11.36551049 [mEh]       7.13196551 [kcal/mol]      29.84014369 [kJ/mol]
+      Exch10(S^2)                   0.00000000 [mEh]       0.00000000 [kcal/mol]       0.00000000 [kJ/mol]
+
+    Induction                      -3.36222891 [mEh]      -2.10983049 [kcal/mol]      -8.82753078 [kJ/mol]
+      Ind20,r                      -4.51311145 [mEh]      -2.83202019 [kcal/mol]     -11.84917247 [kJ/mol]
+      Exch-Ind20,r                  2.52080042 [mEh]       1.58182615 [kcal/mol]       6.61836059 [kJ/mol]
+      delta HF,r (2)               -1.36991788 [mEh]      -0.85963645 [kcal/mol]      -3.59671890 [kJ/mol]
+      Induction (A<-B)             -0.85810665 [mEh]      -0.53847005 [kcal/mol]      -2.25295870 [kJ/mol]
+      Induction (B<-A)             -2.50412226 [mEh]      -1.57136044 [kcal/mol]      -6.57457208 [kJ/mol]
+
+    Dispersion                     -2.02807374 [mEh]      -1.27263549 [kcal/mol]      -5.32470688 [kJ/mol]
+      Disp20                       -2.57585709 [mEh]      -1.61637473 [kcal/mol]      -6.76291186 [kJ/mol]
+      Exch-Disp20                   0.54778335 [mEh]       0.34373924 [kcal/mol]       1.43820499 [kJ/mol]
+
+  Total HF                         -6.07392216 [mEh]      -3.81144370 [kcal/mol]     -15.94708043 [kJ/mol]
+  Total SAPT0                      -8.10199590 [mEh]      -5.08407918 [kcal/mol]     -21.27178730 [kJ/mol]
+
+  --------------------------------------------------------------------------------------------------------
+    Han Solo: This is *not* gonna work.
+    Luke Skywalker: Why didn't you say so before?
+    Han Solo: I *did* say so before.
