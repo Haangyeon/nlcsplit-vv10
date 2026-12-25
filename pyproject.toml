@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "nlcsplit"
 version = "0.2.0"
-description = "按片段归属分解 VV10/rVV10 非局域关联能（PySCF 后端，显式成对双重和）"
+description = "Real-space pair attribution of VV10/rVV10 nonlocal correlation energy in PySCF"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "Apache-2.0"
